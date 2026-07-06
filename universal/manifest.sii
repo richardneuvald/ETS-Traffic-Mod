@@ -1,0 +1,23 @@
+SiiNunit
+{
+# Manifest File for Euro Truck Simulator 2 Mod Manager
+# Defines mod version, categories, icon, and description file.
+
+mod_package : .package.trafficmod {
+
+	# Mod version
+	package_version: "1.0.0"
+
+	# Developer details (Author)
+	author: "ETS2 Traffic Modding Team"
+
+	# Mod category in the selection list
+	category[]: "ai_traffic"
+
+	# Path to the icon image in the root directory
+	icon: "mod_icon.jpg"
+
+	# Path to the description text file in the root directory
+	description_file: "description.txt"
+}
+}

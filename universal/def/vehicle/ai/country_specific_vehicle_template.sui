@@ -1,0 +1,57 @@
+# Country-Specific AI Vehicle Template (TrafficMod)
+# Use this method to bypass the global limitation of safety/patience modifiers in ETS2.
+# By defining country-specific vehicle variations (e.g. traffic.punto.italy), you can set 
+# custom maximum speeds, engine torque, or weights, which affects how aggressive they drive.
+
+# 1. Italian Sporty / Aggressive Hatchback Variant (Fast, quick braking/acceleration)
+traffic_vehicle : traffic.punto.italy
+{
+	accessories[]: .punto.italy.chassis
+	accessories[]: .punto.italy.fwheel
+	accessories[]: .punto.italy.rwheel
+
+	# Higher speed limit to simulate aggressive driving
+	max_speed: 180              # (Default base: 140) - Drives faster when overtaking or on highway
+
+	vehicle_mass: 1100          # Lighter vehicle mass affects momentum
+	
+	sound_move[]: "/sound/traffic/car_default_2.soundref"
+
+	tags[]: common
+	tags[]: italy               # Custom tag to target country spawns
+
+	@include "drivers_generic.sui"
+}
+
+vehicle_accessory: .punto.italy.chassis
+{
+	data_path: "/def/vehicle/ai/punto/chassis.sii"  # Points back to base models/chassis
+}
+
+vehicle_wheel_accessory: .punto.italy.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/front_15in.sii"
+}
+
+vehicle_wheel_accessory: .punto.italy.rwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/rear_15in.sii"
+}
+
+# =========================================================================
+# HOW TO LINK THIS TO SPAWN SPECIFICALLY IN ITALY:
+# 
+# In your "TrafficMod/def/country/italy/traffic.sii" file, you would define:
+#
+# country_traffic_info : .country.info.traffic.punto.italy {
+# 	object: traffic.punto.italy
+# 	spawn_ratio: 5.00          # High spawn ratio in Italy
+# }
+#
+# country_traffic_info : .country.info.traffic.punto.generic {
+# 	object: traffic.punto
+# 	spawn_ratio: 0.00          # Prevent the slow/default generic version from spawning in Italy
+# }
+# =========================================================================

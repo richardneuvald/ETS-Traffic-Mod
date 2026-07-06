@@ -1,0 +1,8 @@
+﻿SiiNunit
+{
+# Custom Traffic Density for LATVIA (TrafficMod)
+country_traffic_density : .traffic.density.latvia.trafficmod
+{
+	spawn_frequency_modifier: 0.7
+}
+}

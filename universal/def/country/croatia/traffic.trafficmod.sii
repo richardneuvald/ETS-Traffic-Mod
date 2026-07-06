@@ -1,0 +1,34 @@
+﻿SiiNunit
+{
+# Custom Holiday & Resort Traffic Spawn Ratios for CROATIA (TrafficMod)
+
+country_traffic_info : .country.info.traffic.ontour.croatia {
+	object: trailer.ai_car.ontour
+	spawn_ratio: 4.5
+}
+
+country_traffic_info : .country.info.traffic.speedboat.croatia {
+	object: trailer.ai_car.speedboat
+	spawn_ratio: 4
+}
+
+country_traffic_info : .country.info.traffic.hymer.croatia {
+	object: traffic.hymer
+	spawn_ratio: 2.5
+}
+
+country_traffic_info : .country.info.traffic.larus.croatia {
+	object: traffic.larus
+	spawn_ratio: 2.5
+}
+
+country_traffic_info : .country.info.traffic.larus_rack.croatia {
+	object: traffic.larus.rack
+	spawn_ratio: 2.5
+}
+
+country_traffic_info : .country.info.traffic.larus_roof.croatia {
+	object: traffic.larus.roof
+	spawn_ratio: 2.5
+}
+}
