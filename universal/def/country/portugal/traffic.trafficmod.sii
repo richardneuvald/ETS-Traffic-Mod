@@ -31,14 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.portugal {
 	object: traffic.larus.roof
 	spawn_ratio: 2.5
 }
-
-country_traffic_info : .country.info.traffic.superb.pol_pt_gnr {
-	object: traffic.superb.pol_pt_gnr
-	spawn_ratio: 1.5
-}
-
-country_traffic_info : .country.info.traffic.captur.pol_pt_psp {
-	object: traffic.captur.pol_pt_psp
-	spawn_ratio: 1.5
-}
 }

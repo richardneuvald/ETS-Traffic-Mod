@@ -31,14 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.bulgaria {
 	object: traffic.larus.roof
 	spawn_ratio: 1.5
 }
-
-country_traffic_info : .country.info.traffic.bgeed.pol_bg {
-	object: traffic.bgeed.pol_bg
-	spawn_ratio: 1
-}
-
-country_traffic_info : .country.info.traffic.transport_t6.pol_bg_cus {
-	object: traffic.transport_t6.pol_bg_cus
-	spawn_ratio: 1
-}
 }

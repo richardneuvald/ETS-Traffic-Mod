@@ -31,14 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.estonia {
 	object: traffic.larus.roof
 	spawn_ratio: 1.5
 }
-
-country_traffic_info : .country.info.traffic.superb.pol_ee {
-	object: traffic.superb.pol_ee
-	spawn_ratio: 1
-}
-
-country_traffic_info : .country.info.traffic.superb.pol_ee_old {
-	object: traffic.superb.pol_ee_old
-	spawn_ratio: 1
-}
 }

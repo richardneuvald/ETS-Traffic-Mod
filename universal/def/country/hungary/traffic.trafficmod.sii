@@ -31,9 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.hungary {
 	object: traffic.larus.roof
 	spawn_ratio: 1.5
 }
-
-country_traffic_info : .country.info.traffic.focus_2009.pol_hu {
-	object: traffic.focus_2009.pol_hu
-	spawn_ratio: 1
-}
 }

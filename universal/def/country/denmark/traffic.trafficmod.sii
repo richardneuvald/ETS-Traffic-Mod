@@ -31,9 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.denmark {
 	object: traffic.larus.roof
 	spawn_ratio: 2.5
 }
-
-country_traffic_info : .country.info.traffic.passat_2014.pol_dk {
-	object: traffic.passat_2014.pol_dk
-	spawn_ratio: 3
-}
 }

@@ -31,19 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.germany {
 	object: traffic.larus.roof
 	spawn_ratio: 2
 }
-
-country_traffic_info : .country.info.traffic.passat_cc.pol_de {
-	object: traffic.passat_cc.pol_de
-	spawn_ratio: 2
-}
-
-country_traffic_info : .country.info.traffic.combi.betrude_m5.22.pol_de {
-	object: traffic.combi.betrude_m5.22.pol_de
-	spawn_ratio: 4
-}
-
-country_traffic_info : .country.info.traffic.passat_2014.pol_de {
-	object: traffic.passat_2014.pol_de
-	spawn_ratio: 2
-}
 }

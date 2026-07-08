@@ -31,9 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.sweden {
 	object: traffic.larus.roof
 	spawn_ratio: 3.5
 }
-
-country_traffic_info : .country.info.traffic.volvo_xc70.pol_se {
-	object: traffic.volvo_xc70.pol_se
-	spawn_ratio: 3
-}
 }

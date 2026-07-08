@@ -31,9 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.slovenia {
 	object: traffic.larus.roof
 	spawn_ratio: 1.8
 }
-
-country_traffic_info : .country.info.traffic.combi.premium_23.pol_sl {
-	object: traffic.combi.premium_23.pol_sl
-	spawn_ratio: 1
-}
 }

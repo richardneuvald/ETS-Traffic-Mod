@@ -31,9 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.netherlands {
 	object: traffic.larus.roof
 	spawn_ratio: 2.5
 }
-
-country_traffic_info : .country.info.traffic.vw_touran.pol_nl {
-	object: traffic.vw_touran.pol_nl
-	spawn_ratio: 4
-}
 }

@@ -6,10 +6,10 @@ SiiNunit
 mod_package : .package.trafficmod {
 
 	# Mod version
-	package_version: "2.0.0"
+	package_version: "1.0.0"
 
 	# Developer details (Author)
-	author: "Richard Neuvald"
+	author: "ETS2 Traffic Modding Team"
 
 	# Mod category in the selection list
 	category[]: "ai_traffic"

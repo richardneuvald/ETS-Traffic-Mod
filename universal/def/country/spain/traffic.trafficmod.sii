@@ -31,9 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.spain {
 	object: traffic.larus.roof
 	spawn_ratio: 2.5
 }
-
-country_traffic_info : .country.info.traffic.ortiz_combi.pol_es_es {
-	object: traffic.ortiz_combi.pol_es_es
-	spawn_ratio: 1.5
-}
 }

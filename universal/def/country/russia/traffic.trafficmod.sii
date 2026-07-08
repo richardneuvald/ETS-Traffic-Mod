@@ -31,14 +31,4 @@ country_traffic_info : .country.info.traffic.larus_roof.russia {
 	object: traffic.larus.roof
 	spawn_ratio: 1
 }
-
-country_traffic_info : .country.info.traffic.focus_2009.pol_ru {
-	object: traffic.focus_2009.pol_ru
-	spawn_ratio: 1
-}
-
-country_traffic_info : .country.info.traffic.ava_469.pol_ru_cus {
-	object: traffic.ava_469.pol_ru_cus
-	spawn_ratio: 1
-}
 }
