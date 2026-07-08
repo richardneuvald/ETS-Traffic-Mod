@@ -1,7 +1,7 @@
 ============================================================
        REALISTIC TRAFFIC PSYCHOLOGY MOD
 ============================================================
-Version: 1.0.0
+Version: 2.0.0
 Compatibility: Euro Truck Simulator 2 (1.40+)
 Category: AI Traffic / Behavior / Density
 Language: English
@@ -46,6 +46,50 @@ the simulator.
    Increased the absolute maximum AI vehicle count limit from the default 
    50 to 150 (via traffic_data.sii). This allows the road network to 
    physically accommodate the dense rush hour traffic and border queues.
+
+7. COUNTRY-SPECIFIC POLICE PATROLS & ALERTNESS:
+   - Scaled patrol car spawn rates by region (e.g. 4x higher in Germany/UK,
+     3x higher in Nordic regions, and reduced in the Balkans).
+   - Fines are multiplied by 3 (up from 2) in the vicinity of police patrols.
+   - Patrols are highly alert: reduced detection delays and 100% check 
+     probability for traffic offenses.
+
+8. MUNICIPAL CLEANUP SHIFT CYCLES:
+   - Street sweepers and garbage trucks operate on realistic early morning 
+     shifts (04:00 - 08:00) with minimal daytime and zero nighttime spawns.
+
+9. ACTIVE URBAN MOBILITY FLOWS:
+   - Elevated city transit bus and tram spawning rates to make cities feel 
+     bustling and active.
+   - Boosted spawn rates of local delivery vans (truck_light) and taxis 
+     (car_custom) inside city limits.
+   - Tuned AI driver parameters to reduce yield hesitation, leading to 
+     a more realistic, competitive city driving pace.
+
+10. DENSE RAILWAYS & METRO NETWORKS:
+    - Increased train spawn rates by 5x at rail crossings (cargo and passenger trains).
+    - Doubled city metro and subway train frequencies to add life to overpasses and tunnels.
+
+11. ACTIVE EMERGENCY SERVICES:
+    - Significantly increased spawn rates of ambulances and fire trucks in city areas,
+      making emergency siren responses a common sight.
+
+12. AGRICULTURAL COUNTRY LIFE (RURAL TRACTORS):
+    - Increased spawning of slow-moving farm tractors on two-lane country roads during
+      the day (they go off-duty at night), adding a realistic overtaking challenge.
+
+13. WEIGH STATION CONGESTION (TRUCK QUEUES):
+    - Increased truck spawn density at highway weigh station scales, creating realistic
+      queues of freight trucks waiting to be checked.
+
+14. ELIMINATED POP-IN & REAR MIRROR FLOWS:
+    - Increased spawn/despawn distances (800m front, 350m back) to make AI generation
+      invisible on long straight roads.
+    - Rear-view mirrors stay populated with vehicles catching up from far behind.
+
+15. INTERSECTION GRIDLOCK PREVENTION:
+    - Reduced AI yielding timeouts and wait delays to ensure that if a junction is blocked,
+      AI drivers resolve conflicts and route around issues much faster.
 
 ------------------------------------------------------------
 DEVELOPER

@@ -31,4 +31,9 @@ country_traffic_info : .country.info.traffic.larus_roof.france {
 	object: traffic.larus.roof
 	spawn_ratio: 2.5
 }
+
+country_traffic_info : .country.info.traffic.megane.pol_fr_gen {
+	object: traffic.megane.pol_fr_gen
+	spawn_ratio: 1.5
+}
 }

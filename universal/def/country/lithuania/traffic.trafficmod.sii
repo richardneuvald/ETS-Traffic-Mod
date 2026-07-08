@@ -31,4 +31,14 @@ country_traffic_info : .country.info.traffic.larus_roof.lithuania {
 	object: traffic.larus.roof
 	spawn_ratio: 1.5
 }
+
+country_traffic_info : .country.info.traffic.octavia_iii.pol_lt {
+	object: traffic.octavia_iii.pol_lt
+	spawn_ratio: 1
+}
+
+country_traffic_info : .country.info.traffic.crafter.pol_lt_cus {
+	object: traffic.crafter.pol_lt_cus
+	spawn_ratio: 1
+}
 }

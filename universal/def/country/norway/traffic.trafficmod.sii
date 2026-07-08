@@ -31,4 +31,9 @@ country_traffic_info : .country.info.traffic.larus_roof.norway {
 	object: traffic.larus.roof
 	spawn_ratio: 4
 }
+
+country_traffic_info : .country.info.traffic.passat_2014.pol_no {
+	object: traffic.passat_2014.pol_no
+	spawn_ratio: 1.5
+}
 }

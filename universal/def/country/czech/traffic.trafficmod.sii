@@ -31,4 +31,14 @@ country_traffic_info : .country.info.traffic.larus_roof.czech {
 	object: traffic.larus.roof
 	spawn_ratio: 1.5
 }
+
+country_traffic_info : .country.info.traffic.octavia_iii.pol_cz {
+	object: traffic.octavia_iii.pol_cz
+	spawn_ratio: 1
+}
+
+country_traffic_info : .country.info.traffic.combi.betrude_m5.22.pol_cz {
+	object: traffic.combi.betrude_m5.22.pol_cz
+	spawn_ratio: 1
+}
 }

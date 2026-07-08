@@ -31,4 +31,14 @@ country_traffic_info : .country.info.traffic.larus_roof.poland {
 	object: traffic.larus.roof
 	spawn_ratio: 1.5
 }
+
+country_traffic_info : .country.info.traffic.k_ceed_c.pol_pl {
+	object: traffic.k_ceed_c.pol_pl
+	spawn_ratio: 1
+}
+
+country_traffic_info : .country.info.traffic.transport_t6.pol_pl_cus {
+	object: traffic.transport_t6.pol_pl_cus
+	spawn_ratio: 1
+}
 }

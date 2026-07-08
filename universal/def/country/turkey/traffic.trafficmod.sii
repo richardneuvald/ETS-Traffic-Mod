@@ -31,4 +31,14 @@ country_traffic_info : .country.info.traffic.larus_roof.turkey {
 	object: traffic.larus.roof
 	spawn_ratio: 1
 }
+
+country_traffic_info : .country.info.traffic.toyco.pol_tr {
+	object: traffic.toyco.pol_tr
+	spawn_ratio: 1
+}
+
+country_traffic_info : .country.info.traffic.transport_t6.pol_tr_cus {
+	object: traffic.transport_t6.pol_tr_cus
+	spawn_ratio: 1
+}
 }

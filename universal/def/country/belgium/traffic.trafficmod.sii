@@ -31,4 +31,9 @@ country_traffic_info : .country.info.traffic.larus_roof.belgium {
 	object: traffic.larus.roof
 	spawn_ratio: 2
 }
+
+country_traffic_info : .country.info.traffic.audi_a6.pol_be {
+	object: traffic.audi_a6.pol_be
+	spawn_ratio: 4
+}
 }

@@ -31,4 +31,9 @@ country_traffic_info : .country.info.traffic.larus_roof.serbia {
 	object: traffic.larus.roof
 	spawn_ratio: 1.2
 }
+
+country_traffic_info : .country.info.traffic.stepron.sedan.premium_23.pol_rs {
+	object: traffic.stepron.sedan.premium_23.pol_rs
+	spawn_ratio: 0.8
+}
 }
