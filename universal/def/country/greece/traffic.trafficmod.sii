@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.greece {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 4.5
+	spawn_ratio: 11.25
 }
 
 country_traffic_info : .country.info.traffic.speedboat.greece {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 4
+	spawn_ratio: 10
 }
 
 country_traffic_info : .country.info.traffic.hymer.greece {
 	object: traffic.hymer
-	spawn_ratio: 3
+	spawn_ratio: 7.5
 }
 
 country_traffic_info : .country.info.traffic.larus.greece {
 	object: traffic.larus
-	spawn_ratio: 3
+	spawn_ratio: 7.5
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.greece {
 	object: traffic.larus.rack
-	spawn_ratio: 3
+	spawn_ratio: 7.5
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.greece {
 	object: traffic.larus.roof
-	spawn_ratio: 3
+	spawn_ratio: 7.5
 }
 }

@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.luxembourg {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 3
+	spawn_ratio: 7.5
 }
 
 country_traffic_info : .country.info.traffic.speedboat.luxembourg {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 1
+	spawn_ratio: 2.5
 }
 
 country_traffic_info : .country.info.traffic.hymer.luxembourg {
 	object: traffic.hymer
-	spawn_ratio: 2
+	spawn_ratio: 5
 }
 
 country_traffic_info : .country.info.traffic.larus.luxembourg {
 	object: traffic.larus
-	spawn_ratio: 2
+	spawn_ratio: 5
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.luxembourg {
 	object: traffic.larus.rack
-	spawn_ratio: 2
+	spawn_ratio: 5
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.luxembourg {
 	object: traffic.larus.roof
-	spawn_ratio: 2
+	spawn_ratio: 5
 }
 }

@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.macedonia {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 2
+	spawn_ratio: 5
 }
 
 country_traffic_info : .country.info.traffic.speedboat.macedonia {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 1
+	spawn_ratio: 2.5
 }
 
 country_traffic_info : .country.info.traffic.hymer.macedonia {
 	object: traffic.hymer
-	spawn_ratio: 1.2
+	spawn_ratio: 3
 }
 
 country_traffic_info : .country.info.traffic.larus.macedonia {
 	object: traffic.larus
-	spawn_ratio: 1.2
+	spawn_ratio: 3
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.macedonia {
 	object: traffic.larus.rack
-	spawn_ratio: 1.2
+	spawn_ratio: 3
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.macedonia {
 	object: traffic.larus.roof
-	spawn_ratio: 1.2
+	spawn_ratio: 3
 }
 }

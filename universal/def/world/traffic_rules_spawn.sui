@@ -9,16 +9,16 @@ traffic_rule_data : traffic_rule.s_car_vl
 	str_params[]: "car"
 
 	num_params[]: 7.0	# 7:00
-	num_params[]: 0.04	# frequency
-	num_params[]: 4		# count limit
+	num_params[]: 0.08	# frequency
+	num_params[]: 8		# count limit
 
 	num_params[]: 17.0	# 17:00
-	num_params[]: 0.03	# frequency
-	num_params[]: 3		# count limit
+	num_params[]: 0.06	# frequency
+	num_params[]: 6		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.02	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.04	# frequency
+	num_params[]: 4		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_car_l
@@ -31,16 +31,16 @@ traffic_rule_data : traffic_rule.s_car_l
 	str_params[]: "car"
 
 	num_params[]: 7.0	# 7:00
-	num_params[]: 0.05	# frequency
-	num_params[]: 8		# count limit
+	num_params[]: 0.1	# frequency
+	num_params[]: 16		# count limit
 
 	num_params[]: 17.0	# 17:00
-	num_params[]: 0.05	# frequency
-	num_params[]: 8		# count limit
+	num_params[]: 0.1	# frequency
+	num_params[]: 16		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.02	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.04	# frequency
+	num_params[]: 4		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_car_h
@@ -54,28 +54,28 @@ traffic_rule_data : traffic_rule.s_car_h
 
 	# Morning Rush Hour (7:00 - 9:00, Peak at 8:00)
 	num_params[]: 8.0	# 8:00
-	num_params[]: 3.0	# Spawn frequency
-	num_params[]: 80	# Count limit
+	num_params[]: 6	# Spawn frequency
+	num_params[]: 160	# Count limit
 
 	# Daytime Constant (10:00 - 14:00, keeping a minimum of 70 cars active on highways)
 	num_params[]: 12.0	# 12:00
-	num_params[]: 2.2	# Spawn frequency
-	num_params[]: 70	# Count limit
+	num_params[]: 4.4	# Spawn frequency
+	num_params[]: 140	# Count limit
 
 	# Afternoon Rush Hour (15:00 - 17:00, Peak at 16:00)
 	num_params[]: 16.0	# 16:00
-	num_params[]: 3.5	# Spawn frequency
-	num_params[]: 95	# Count limit
+	num_params[]: 7	# Spawn frequency
+	num_params[]: 190	# Count limit
 
 	# Evening wind-down
 	num_params[]: 21.0	# 21:00
-	num_params[]: 1.2	# Spawn frequency
-	num_params[]: 40	# Count limit
+	num_params[]: 2.4	# Spawn frequency
+	num_params[]: 80	# Count limit
 
 	# Late Night lull
 	num_params[]: 2.0	# 2:00
-	num_params[]: 0.1	# Spawn frequency
-	num_params[]: 5		# Count limit
+	num_params[]: 0.2	# Spawn frequency
+	num_params[]: 10		# Count limit
 }
 
 traffic_rule_data : traffic_rule.s_car_b
@@ -89,16 +89,16 @@ traffic_rule_data : traffic_rule.s_car_b
 
 	# Peak border crossing times
 	num_params[]: 8.0	# 8:00
-	num_params[]: 3.5	# Spawn frequency
-	num_params[]: 80	# Count limit
+	num_params[]: 10.5	# Spawn frequency
+	num_params[]: 240	# Count limit
 
 	num_params[]: 16.0	# 16:00
-	num_params[]: 4.0	# Spawn frequency
-	num_params[]: 90	# Count limit
+	num_params[]: 12	# Spawn frequency
+	num_params[]: 270	# Count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 1.5	# Spawn frequency
-	num_params[]: 40	# Count limit
+	num_params[]: 4.5	# Spawn frequency
+	num_params[]: 120	# Count limit
 }
 
 traffic_rule_data : traffic_rule.s_car_u
@@ -112,28 +112,28 @@ traffic_rule_data : traffic_rule.s_car_u
 
 	# Morning commute (7:00 - 9:00, Peak at 8:00)
 	num_params[]: 8.0	# 8:00
-	num_params[]: 3.5	# Spawn frequency
-	num_params[]: 65	# Count limit
+	num_params[]: 7	# Spawn frequency
+	num_params[]: 130	# Count limit
 
 	# Daytime Constant (10:00 - 14:00, keeping a minimum of 50 cars active in cities)
 	num_params[]: 12.0	# 12:00
-	num_params[]: 2.2	# Spawn frequency
-	num_params[]: 50	# Count limit
+	num_params[]: 4.4	# Spawn frequency
+	num_params[]: 100	# Count limit
 
 	# Afternoon commute (15:00 - 17:00, Peak at 16:00)
 	num_params[]: 16.0	# 16:00
-	num_params[]: 4.2	# Spawn frequency
-	num_params[]: 75	# Count limit
+	num_params[]: 8.4	# Spawn frequency
+	num_params[]: 150	# Count limit
 
 	# Evening
 	num_params[]: 21.0	# 21:00
-	num_params[]: 1.5	# Spawn frequency
-	num_params[]: 30	# Count limit
+	num_params[]: 3	# Spawn frequency
+	num_params[]: 60	# Count limit
 
 	# Night
 	num_params[]: 2.0	# 2:00
-	num_params[]: 0.15	# Spawn frequency
-	num_params[]: 8		# Count limit
+	num_params[]: 0.3	# Spawn frequency
+	num_params[]: 16		# Count limit
 }
 
 traffic_rule_data : traffic_rule.s_car_uh
@@ -146,20 +146,20 @@ traffic_rule_data : traffic_rule.s_car_uh
 	str_params[]: "car"
 
 	num_params[]: 6.0	# 6:00
-	num_params[]: 2.0	# frequency
-	num_params[]: 50	# count limit
+	num_params[]: 4	# frequency
+	num_params[]: 100	# count limit
 
 	num_params[]: 12.0 	# 12:00
-	num_params[]: 1.0	# frequency
-	num_params[]: 50	# count limit
+	num_params[]: 2	# frequency
+	num_params[]: 100	# count limit
 
 	num_params[]: 17.0	# 17:00
-	num_params[]: 2.0	# frequency
-	num_params[]: 50	# count limit
+	num_params[]: 4	# frequency
+	num_params[]: 100	# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.6	# frequency
-	num_params[]: 35	# count limit
+	num_params[]: 1.2	# frequency
+	num_params[]: 70	# count limit
 }
 
 traffic_rule_data : traffic_rule.s_car_cs_u
@@ -172,20 +172,20 @@ traffic_rule_data : traffic_rule.s_car_cs_u
 	str_params[]: "car_custom urban !large_city"
 
 	num_params[]: 6.0	# 6:00
-	num_params[]: 0.1	# frequency
-	num_params[]: 8		# count limit
+	num_params[]: 0.2	# frequency
+	num_params[]: 16		# count limit
 
 	num_params[]: 12.0 	# 12:00
-	num_params[]: 0.08	# frequency
-	num_params[]: 5		# count limit
+	num_params[]: 0.16	# frequency
+	num_params[]: 10		# count limit
 
 	num_params[]: 17.0	# 17:00
-	num_params[]: 0.08	# frequency
-	num_params[]: 5		# count limit
+	num_params[]: 0.16	# frequency
+	num_params[]: 10		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.1	# frequency
-	num_params[]: 3		# count limit
+	num_params[]: 0.2	# frequency
+	num_params[]: 6		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_car_c_u
@@ -198,20 +198,20 @@ traffic_rule_data : traffic_rule.s_car_c_u
 	str_params[]: "car_custom urban"
 
 	num_params[]: 6.0	# 6:00
-	num_params[]: 0.1	# frequency
-	num_params[]: 8		# count limit
+	num_params[]: 0.2	# frequency
+	num_params[]: 16		# count limit
 
 	num_params[]: 12.0 	# 12:00
-	num_params[]: 0.08	# frequency
-	num_params[]: 5		# count limit
+	num_params[]: 0.16	# frequency
+	num_params[]: 10		# count limit
 
 	num_params[]: 17.0	# 17:00
-	num_params[]: 0.08	# frequency
-	num_params[]: 5		# count limit
+	num_params[]: 0.16	# frequency
+	num_params[]: 10		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.1	# frequency
-	num_params[]: 3		# count limit
+	num_params[]: 0.2	# frequency
+	num_params[]: 6		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_trl_u
@@ -340,8 +340,8 @@ traffic_rule_data : traffic_rule.s_truck_vl
 	num_params[]: 1		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.02	# frequency
-	num_params[]: 1		# count limit
+	num_params[]: 0.06	# frequency
+	num_params[]: 2		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_truck_l
@@ -362,8 +362,8 @@ traffic_rule_data : traffic_rule.s_truck_l
 	num_params[]: 3		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.04	# frequency
-	num_params[]: 3		# count limit
+	num_params[]: 0.12	# frequency
+	num_params[]: 8		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_truck_h
@@ -392,8 +392,8 @@ traffic_rule_data : traffic_rule.s_truck_h
 
 	# Night trucking
 	num_params[]: 2.0	# 2:00
-	num_params[]: 0.5	# Spawn frequency
-	num_params[]: 12	# Count limit
+	num_params[]: 1.5	# Spawn frequency
+	num_params[]: 30	# Count limit
 }
 
 traffic_rule_data : traffic_rule.s_truck_b
@@ -407,16 +407,16 @@ traffic_rule_data : traffic_rule.s_truck_b
 	str_params[]: "truck"
 
 	num_params[]: 8.0	# 8:00
-	num_params[]: 2.0	# Spawn frequency
-	num_params[]: 35	# Count limit
+	num_params[]: 6	# Spawn frequency
+	num_params[]: 105	# Count limit
 
 	num_params[]: 16.0	# 16:00
-	num_params[]: 2.5	# Spawn frequency
-	num_params[]: 40	# Count limit
+	num_params[]: 7.5	# Spawn frequency
+	num_params[]: 120	# Count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 1.0	# Spawn frequency
-	num_params[]: 15	# Count limit
+	num_params[]: 3	# Spawn frequency
+	num_params[]: 45	# Count limit
 }
 
 traffic_rule_data : traffic_rule.s_truck_u
@@ -441,8 +441,8 @@ traffic_rule_data : traffic_rule.s_truck_u
 	num_params[]: 2		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.2	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.6	# frequency
+	num_params[]: 5		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_truck_cs_u
@@ -467,7 +467,7 @@ traffic_rule_data : traffic_rule.s_truck_cs_u
 	num_params[]: 2		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.0	# frequency
+	num_params[]: 0	# frequency
 	num_params[]: 0		# count limit
 }
 
@@ -494,7 +494,7 @@ traffic_rule_data : traffic_rule.s_truck_c_u
 	num_params[]: 2		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.0	# frequency
+	num_params[]: 0	# frequency
 	num_params[]: 0		# count limit
 }
 
@@ -584,16 +584,16 @@ traffic_rule_data : traffic_rule.s_bus_b
 	str_params[]: "bus"
 
 	num_params[]: 8.0	# 8:00
-	num_params[]: 0.8	# Spawn frequency
-	num_params[]: 10	# Count limit
+	num_params[]: 2.4	# Spawn frequency
+	num_params[]: 30	# Count limit
 
 	num_params[]: 16.0	# 16:00
-	num_params[]: 1.0	# Spawn frequency
-	num_params[]: 10	# Count limit
+	num_params[]: 3	# Spawn frequency
+	num_params[]: 30	# Count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.3	# Spawn frequency
-	num_params[]: 4		# Count limit
+	num_params[]: 0.9	# Spawn frequency
+	num_params[]: 12		# Count limit
 }
 
 traffic_rule_data : traffic_rule.s_bus_c
@@ -607,17 +607,17 @@ traffic_rule_data : traffic_rule.s_bus_c
 
 	# Daytime schedule
 	num_params[]: 8.0	# 8:00
-	num_params[]: 1.2	# Spawn frequency
-	num_params[]: 12	# Count limit
+	num_params[]: 3.5	# Spawn frequency
+	num_params[]: 35	# Count limit
 
 	num_params[]: 16.0	# 16:00
-	num_params[]: 1.1	# Spawn frequency
-	num_params[]: 12	# Count limit
+	num_params[]: 3.2	# Spawn frequency
+	num_params[]: 35	# Count limit
 
 	# Night transit
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.25	# Spawn frequency
-	num_params[]: 3		# Count limit
+	num_params[]: 0.5	# Spawn frequency
+	num_params[]: 8		# Count limit
 }
 
 traffic_rule_data : traffic_rule.s_bus_t
@@ -631,24 +631,24 @@ traffic_rule_data : traffic_rule.s_bus_t
 	str_params[]: "bus_custom rapid_trans"
 
 	num_params[]: 6.0	# 06:00
-	num_params[]: 0.5	# frequency
-	num_params[]: 6		# count limit
+	num_params[]: 1.5	# frequency
+	num_params[]: 15	# count limit
 
 	num_params[]: 11.0	# 11:00
-	num_params[]: 0.5	# frequency
-	num_params[]: 5		# count limit
+	num_params[]: 1.2	# frequency
+	num_params[]: 12	# count limit
 
 	num_params[]: 16.0	# 16:00
-	num_params[]: 0.5	# frequency
-	num_params[]: 6		# count limit
+	num_params[]: 1.5	# frequency
+	num_params[]: 15	# count limit
 
 	num_params[]: 20.0	# 20:00
-	num_params[]: 0.5	# frequency
-	num_params[]: 6		# count limit
+	num_params[]: 1.2	# frequency
+	num_params[]: 12	# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.2	# frequency
-	num_params[]: 5		# count limit
+	num_params[]: 0.5	# frequency
+	num_params[]: 8		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_police
@@ -661,8 +661,8 @@ traffic_rule_data : traffic_rule.s_police
 	str_params[]: "police !customs"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.025	# frequency
-	num_params[]: 1		# count limit
+	num_params[]: 0.1	# frequency
+	num_params[]: 3		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_police_u
@@ -675,8 +675,8 @@ traffic_rule_data : traffic_rule.s_police_u
 	str_params[]: "police !customs"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.05	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.2	# frequency
+	num_params[]: 4		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_tram
@@ -710,8 +710,8 @@ traffic_rule_data : traffic_rule.s_train
 	str_params[]: "train"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.015	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.15	# frequency
+	num_params[]: 6		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_train_c
@@ -724,8 +724,8 @@ traffic_rule_data : traffic_rule.s_train_c
 	str_params[]: "train cargo"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.015	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.15	# frequency
+	num_params[]: 6		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_train_p
@@ -738,8 +738,8 @@ traffic_rule_data : traffic_rule.s_train_p
 	str_params[]: "train passenger"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.015	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.15	# frequency
+	num_params[]: 6		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_train_d
@@ -766,8 +766,8 @@ traffic_rule_data : traffic_rule.s_train_w
 	str_params[]: "train_wire"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.015	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.15	# frequency
+	num_params[]: 6		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_train_w_c
@@ -780,8 +780,8 @@ traffic_rule_data : traffic_rule.s_train_w_c
 	str_params[]: "train_wire cargo"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.015	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.15	# frequency
+	num_params[]: 6		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_train_w_p
@@ -794,8 +794,8 @@ traffic_rule_data : traffic_rule.s_train_w_p
 	str_params[]: "train_wire passenger"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.015	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.15	# frequency
+	num_params[]: 6		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_train_w_d
@@ -822,16 +822,16 @@ traffic_rule_data : traffic_rule.s_train_m
 	str_params[]: "train_custom metro"
 
 	num_params[]: 7.0	# 7:00
-	num_params[]: 0.8	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 2	# frequency
+	num_params[]: 5		# count limit
 
 	num_params[]: 17.0	# 17:00
-	num_params[]: 0.8	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 2	# frequency
+	num_params[]: 5		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.1	# frequency
-	num_params[]: 1		# count limit
+	num_params[]: 0.25	# frequency
+	num_params[]: 2		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_train_c_u
@@ -843,16 +843,16 @@ traffic_rule_data : traffic_rule.s_train_c_u
 	str_params[]: "train_custom context"
 
 	num_params[]: 7.0	# 7:00
-	num_params[]: 0.8	# frequency
-	num_params[]: 3		# count limit
+	num_params[]: 2	# frequency
+	num_params[]: 8		# count limit
 
 	num_params[]: 17.0	# 17:00
-	num_params[]: 0.8	# frequency
-	num_params[]: 3		# count limit
+	num_params[]: 2	# frequency
+	num_params[]: 8		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.1	# frequency
-	num_params[]: 3		# count limit
+	num_params[]: 0.25	# frequency
+	num_params[]: 8		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_slow
@@ -864,12 +864,12 @@ traffic_rule_data : traffic_rule.s_slow
 	str_params[]: "truck_custom slow"
 
 	num_params[]: 6.0	# 6:00
-	num_params[]: 0.08	# frequency
-	num_params[]: 1		# count limit
+	num_params[]: 0.3	# frequency
+	num_params[]: 3		# count limit
 
 	num_params[]: 17.0	# 17:00
-	num_params[]: 0.08	# frequency
-	num_params[]: 1		# count limit
+	num_params[]: 0.3	# frequency
+	num_params[]: 3		# count limit
 
 	num_params[]: 0.0	# 00:00
 	num_params[]: 0.0	# frequency
@@ -894,7 +894,7 @@ traffic_rule_data : traffic_rule.s_truck_r
 	num_params[]: 1		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.0	# frequency
+	num_params[]: 0	# frequency
 	num_params[]: 0		# count limit
 }
 
@@ -922,8 +922,8 @@ traffic_rule_data : traffic_rule.s_train_dp
 	str_params[]: "train_cargo depot 5-8"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.02	# frequency
-	num_params[]: 1		# count limit
+	num_params[]: 0.05	# frequency
+	num_params[]: 3		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_train_w_dp
@@ -940,8 +940,8 @@ traffic_rule_data : traffic_rule.s_train_w_dp
 	str_params[]: "train_cargo depot 5-8"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.02	# frequency
-	num_params[]: 1		# count limit
+	num_params[]: 0.05	# frequency
+	num_params[]: 3		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_train_c_dp
@@ -957,8 +957,8 @@ traffic_rule_data : traffic_rule.s_train_c_dp
 	str_params[]: "train_custom context"
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.02	# frequency
-	num_params[]: 1		# count limit
+	num_params[]: 0.05	# frequency
+	num_params[]: 3		# count limit
 }
 
 
@@ -979,7 +979,7 @@ traffic_rule_data : traffic_rule.s_truck_c_d
 	num_params[]: 4		# count limit
 
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.0	# frequency
+	num_params[]: 0	# frequency
 	num_params[]: 0		# count limit
 }
 
@@ -1080,4 +1080,54 @@ traffic_rule_data : traffic_rule.s_fire_u
 	num_params[]: 0.0	# 00:00
 	num_params[]: 0.03	# frequency
 	num_params[]: 1		# count limit
+}
+
+traffic_rule_data : traffic_rule.s_car_park
+{
+	# name: "Spawn density car parking"
+
+	rule: "density"
+
+	str_params[]: "ranged: true"
+	str_params[]: "context: true"
+
+	str_params[]: "lanes: 0.6 0.35 0.05"
+	str_params[]: "car"
+
+	num_params[]: 7.0	# 7:00
+	num_params[]: 0.3	# frequency
+	num_params[]: 12	# count limit
+
+	num_params[]: 17.0	# 17:00
+	num_params[]: 0.3	# frequency
+	num_params[]: 12	# count limit
+
+	num_params[]: 0.0	# 00:00
+	num_params[]: 0.1	# frequency
+	num_params[]: 4		# count limit
+}
+
+traffic_rule_data : traffic_rule.s_truck_park
+{
+	# name: "Spawn density truck parking/refuel"
+
+	rule: "density"
+
+	str_params[]: "ranged: true"
+	str_params[]: "context: true"
+
+	str_params[]: "truck"
+	str_params[]: "truck context"
+
+	num_params[]: 7.0	# 7:00
+	num_params[]: 0.2	# frequency
+	num_params[]: 8		# count limit
+
+	num_params[]: 17.0	# 17:00
+	num_params[]: 0.2	# frequency
+	num_params[]: 8		# count limit
+
+	num_params[]: 0.0	# 00:00
+	num_params[]: 0.3	# frequency
+	num_params[]: 8		# count limit
 }

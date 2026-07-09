@@ -9,24 +9,24 @@ SiiNunit
 traffic_data : .traffic.data {
 
 	# Maximum AI vehicle count limit (including trucks). Base game default is 50.
-	# Setting this to 150 allows for dense, realistic highway traffic and proper rush hours.
-	max_vehicle_count: 150
+	# Setting this to 250 allows for dense, realistic highway traffic and proper rush hours.
+	max_vehicle_count: 250
 
 	# Global AI safety modifier: Valid range <-1.0; 1.0>
 	# -1.0 = Minimum safety (aggressive, short safety distance, tailgating, late/abrupt braking)
 	#  1.0 = Maximum safety (defensive, large safety distance, early/smooth braking)
 	# Default base game is 0.3. A slightly lower value makes traffic feel more dynamic and realistic.
-	ai_safety_modifier: 0.1
+	ai_safety_modifier: 0.0
 
 	# Global AI patience modifier: Valid range <-1.0; 1.0>
 	# -1.0 = Minimum patience (impatient, frequent overtaking, rapid lane changes, fast horn usage)
 	#  1.0 = Maximum patience (very patient, rarely overtakes, polite yielding, slow horn usage)
 	# Default base game is 0.0. Lowering it slightly increases overtaking on highways and two-lane roads.
-	ai_patience_modifier: -0.1
+	ai_patience_modifier: -0.7
 
 	# Horn and blink delay intervals in seconds: (minimum, maximum)
 	# Lower patience causes the AI to select values closer to the minimum.
-	ai_horn_delay: (3.0, 7.0)
+	ai_horn_delay: (0.5, 1.5)
 	ai_blink_delay: (2.0, 5.0)
 
 	# Yield attributes

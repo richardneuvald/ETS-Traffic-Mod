@@ -765,6 +765,9 @@ traffic_rule_data : traffic_rule.rest_area
 	additional_rules[]: traffic_rule.limit_30
 	additional_rules[]: traffic_rule.no_tow
 
+	additional_rules[]: traffic_rule.s_car_park
+	additional_rules[]: traffic_rule.s_truck_park
+
 	editor_allow_traffic_areas: true
 }
 
@@ -789,6 +792,9 @@ traffic_rule_data : traffic_rule.gas_area
 	additional_rules[]: traffic_rule.limit_30
 	additional_rules[]: traffic_rule.no_tow
 
+	additional_rules[]: traffic_rule.s_car_park
+	additional_rules[]: traffic_rule.s_truck_park
+
 	editor_allow_traffic_areas: true
 }
 
@@ -797,6 +803,9 @@ traffic_rule_data : traffic_rule.truck_stop
 	name: "[context] Truck stop area"
 
 	additional_rules[]: traffic_rule.rest_area
+
+	additional_rules[]: traffic_rule.s_car_park
+	additional_rules[]: traffic_rule.s_truck_park
 
 	editor_allow_traffic_areas: true
 }

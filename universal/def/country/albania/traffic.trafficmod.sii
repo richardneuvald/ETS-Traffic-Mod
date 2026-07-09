@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.albania {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 3
+	spawn_ratio: 7.5
 }
 
 country_traffic_info : .country.info.traffic.speedboat.albania {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 2.5
+	spawn_ratio: 6.25
 }
 
 country_traffic_info : .country.info.traffic.hymer.albania {
 	object: traffic.hymer
-	spawn_ratio: 1.5
+	spawn_ratio: 3.75
 }
 
 country_traffic_info : .country.info.traffic.larus.albania {
 	object: traffic.larus
-	spawn_ratio: 1.5
+	spawn_ratio: 3.75
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.albania {
 	object: traffic.larus.rack
-	spawn_ratio: 1.5
+	spawn_ratio: 3.75
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.albania {
 	object: traffic.larus.roof
-	spawn_ratio: 1.5
+	spawn_ratio: 3.75
 }
 }

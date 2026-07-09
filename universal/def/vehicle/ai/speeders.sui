@@ -1,0 +1,223 @@
+# Mustang Speeder
+traffic_vehicle : traffic.mustang.speeder
+{
+	accessories[]: .mustang.speeder.chassis
+	accessories[]: .mustang.speeder.fwheel
+	accessories[]: .mustang.speeder.rwheel
+
+	max_speed: 240
+	vehicle_mass: 1600
+	spawn_ratio: 0.05
+
+	sound_move[]: "/sound/traffic/car_sport_2.soundref"
+	sound_move[]: "/sound/traffic/car_v8_1.soundref"
+
+	tags[]: expensive
+	tags[]: common
+
+	driver_model[]: "/vehicle/driver/ai_0.pmd"
+	driver_model[]: "/vehicle/driver/ai_1.pmd"
+	driver_model[]: "/vehicle/driver/ai_2.pmd"
+	driver_model[]: "/vehicle/driver/ai_3.pmd"
+	driver_model[]: "/vehicle/driver/ai_4.pmd"
+	driver_model[]: "/vehicle/driver/ai_5.pmd"
+	driver_model[]: "/vehicle/driver/ai_6.pmd"
+	driver_model[]: "/vehicle/driver/ai_7.pmd"
+	driver_model[]: "/vehicle/driver/ai_8.pmd"
+	driver_model[]: "/vehicle/driver/ai_9.pmd"
+	driver_model[]: "/vehicle/driver/ai_10.pmd"
+	driver_model[]: "/vehicle/driver/ai_11.pmd"
+}
+
+vehicle_accessory: .mustang.speeder.chassis
+{
+	data_path: "/def/vehicle/ai/mustang_2015/chassis.sii"
+}
+
+vehicle_wheel_accessory: .mustang.speeder.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/front_mustang.sii"
+}
+
+vehicle_wheel_accessory: .mustang.speeder.rwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/rear_mustang.sii"
+}
+
+# Huracan Speeder
+traffic_vehicle : traffic.huracan.speeder
+{
+	accessories[]: .huracan.speeder.chassis
+	accessories[]: .huracan.speeder.fwheel
+	accessories[]: .huracan.speeder.rwheel
+
+	max_speed: 260
+	vehicle_mass: 2000
+	spawn_ratio: 0.03
+
+	sound_move[]: "/sound/traffic/car_sport_2.soundref"
+
+	tags[]: expensive
+
+	driver_model[]: "/vehicle/driver/ai_0.pmd"
+	driver_model[]: "/vehicle/driver/ai_1.pmd"
+	driver_model[]: "/vehicle/driver/ai_2.pmd"
+	driver_model[]: "/vehicle/driver/ai_3.pmd"
+	driver_model[]: "/vehicle/driver/ai_4.pmd"
+	driver_model[]: "/vehicle/driver/ai_5.pmd"
+	driver_model[]: "/vehicle/driver/ai_6.pmd"
+	driver_model[]: "/vehicle/driver/ai_7.pmd"
+	driver_model[]: "/vehicle/driver/ai_8.pmd"
+	driver_model[]: "/vehicle/driver/ai_9.pmd"
+	driver_model[]: "/vehicle/driver/ai_10.pmd"
+	driver_model[]: "/vehicle/driver/ai_11.pmd"
+}
+
+vehicle_accessory: .huracan.speeder.chassis
+{
+	data_path: "/def/vehicle/ai/huracan/chassis.sii"
+}
+
+vehicle_wheel_accessory: .huracan.speeder.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/huracan_front_b.sii"
+}
+
+vehicle_wheel_accessory: .huracan.speeder.rwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/huracan_rear_b.sii"
+}
+
+# BMW M5 Speeder
+traffic_vehicle : traffic.m5.speeder
+{
+	accessories[]: .m5.speeder.chassis
+	accessories[]: .m5.speeder.fwheel
+	accessories[]: .m5.speeder.rwheel
+
+	max_speed: 230
+	vehicle_mass: 2000
+	spawn_ratio: 0.05
+
+	sound_move[]: "/sound/traffic/car_default_2.soundref"
+	sound_move[]: "/sound/traffic/car_normal_3.soundref"
+
+	tags[]: expensive
+	tags[]: common
+
+	driver_model[]: "/vehicle/driver/ai_0.pmd"
+	driver_model[]: "/vehicle/driver/ai_1.pmd"
+	driver_model[]: "/vehicle/driver/ai_2.pmd"
+	driver_model[]: "/vehicle/driver/ai_3.pmd"
+	driver_model[]: "/vehicle/driver/ai_4.pmd"
+	driver_model[]: "/vehicle/driver/ai_5.pmd"
+	driver_model[]: "/vehicle/driver/ai_6.pmd"
+	driver_model[]: "/vehicle/driver/ai_7.pmd"
+	driver_model[]: "/vehicle/driver/ai_8.pmd"
+	driver_model[]: "/vehicle/driver/ai_9.pmd"
+	driver_model[]: "/vehicle/driver/ai_10.pmd"
+	driver_model[]: "/vehicle/driver/ai_11.pmd"
+}
+
+vehicle_accessory: .m5.speeder.chassis
+{
+	data_path: "/def/vehicle/ai/betrude_m5_22/chassis_sedan.sii"
+}
+
+vehicle_wheel_accessory: .m5.speeder.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/front_18in.sii"
+}
+
+vehicle_wheel_accessory: .m5.speeder.rwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/rear_18in.sii"
+}
+
+# Police BMW 5 Speeder (Highway Patrol)
+traffic_vehicle : traffic.bmw5.police.speeder
+{
+	accessories[]: .bmw5.police.speeder.chassis
+	accessories[]: .bmw5.police.speeder.fwheel
+	accessories[]: .bmw5.police.speeder.rwheel
+
+	max_speed: 210
+	vehicle_mass: 2000
+	spawn_ratio: 0.02
+
+	sound_move[]: "/sound/traffic/car_default_2.soundref"
+	sound_move[]: "/sound/traffic/car_normal_3.soundref"
+
+	driver_model[]: "/vehicle/driver/driver_police/ai_0.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_1.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_2.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_3.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_4.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_5.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_6.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_7.pmd"
+}
+
+vehicle_accessory: .bmw5.police.speeder.chassis
+{
+	data_path: "/def/vehicle/ai/bmw5/chassis_pol_ch.sii"
+}
+
+vehicle_wheel_accessory: .bmw5.police.speeder.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/front_18in_3.sii"
+}
+
+vehicle_wheel_accessory: .bmw5.police.speeder.rwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/rear_18in_3.sii"
+}
+
+# Police Audi A6 Speeder (Highway Patrol)
+traffic_vehicle : traffic.audi_a6.police.speeder
+{
+	accessories[]: .audi_a6.police.speeder.chassis
+	accessories[]: .audi_a6.police.speeder.fwheel
+	accessories[]: .audi_a6.police.speeder.rwheel
+
+	max_speed: 210
+	vehicle_mass: 2000
+	spawn_ratio: 0.02
+
+	sound_move[]: "/sound/traffic/car_normal_3.soundref"
+	sound_move[]: "/sound/traffic/car_diesel_2.soundref"
+
+	driver_model[]: "/vehicle/driver/driver_police/ai_0.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_1.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_2.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_3.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_4.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_5.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_6.pmd"
+	driver_model[]: "/vehicle/driver/driver_police/ai_7.pmd"
+}
+
+vehicle_accessory: .audi_a6.police.speeder.chassis
+{
+	data_path: "/def/vehicle/ai/audi_a6/chassis_pol_be.sii"
+}
+
+vehicle_wheel_accessory: .audi_a6.police.speeder.fwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/front_18in.sii"
+}
+
+vehicle_wheel_accessory: .audi_a6.police.speeder.rwheel
+{
+	offset: 0
+	data_path: "/def/vehicle/ai_wheel/rear_18in.sii"
+}
