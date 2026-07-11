@@ -1,0 +1,55 @@
+SiiNunit
+{
+
+country_speed_limit : .speed_limit.emergency {
+
+	vehicle_speed_class:    emergency
+
+	lane_speed_class[]:	local_road
+	limit[]: 		0
+	urban_limit[]:		100
+
+	lane_speed_class[]: 	expressway
+	limit[]:		0
+	urban_limit[]:		0
+
+	lane_speed_class[]: 	motorway
+	limit[]: 		0
+	urban_limit[]:  	0
+}
+
+country_speed_limit : .speed_limit.sport {
+
+	vehicle_speed_class:    sport
+
+	lane_speed_class[]:	local_road
+	limit[]: 		130
+	urban_limit[]:		100
+
+	lane_speed_class[]: 	expressway
+	limit[]:		0
+	urban_limit[]:		0
+
+	lane_speed_class[]: 	motorway
+	limit[]: 		0
+	urban_limit[]:  	0
+}
+
+country_speed_limit : .speed_limit.moto {
+
+	vehicle_speed_class:    moto
+
+	lane_speed_class[]:	local_road
+	limit[]: 		120
+	urban_limit[]:		90
+
+	lane_speed_class[]: 	expressway
+	limit[]:		130
+	urban_limit[]:		100
+
+	lane_speed_class[]: 	motorway
+	limit[]: 		0
+	urban_limit[]:  	0
+}
+
+}

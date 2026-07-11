@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.estonia {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 6.25
+	spawn_ratio: 6.75
 }
 
 country_traffic_info : .country.info.traffic.speedboat.estonia {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 3.75
+	spawn_ratio: 6.00
 }
 
 country_traffic_info : .country.info.traffic.hymer.estonia {
 	object: traffic.hymer
-	spawn_ratio: 3.75
+	spawn_ratio: 4.50
 }
 
 country_traffic_info : .country.info.traffic.larus.estonia {
 	object: traffic.larus
-	spawn_ratio: 3.75
+	spawn_ratio: 4.50
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.estonia {
 	object: traffic.larus.rack
-	spawn_ratio: 3.75
+	spawn_ratio: 4.50
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.estonia {
 	object: traffic.larus.roof
-	spawn_ratio: 3.75
+	spawn_ratio: 4.50
 }
 }

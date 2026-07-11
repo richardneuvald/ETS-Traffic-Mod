@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.latvia {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 5
+	spawn_ratio: 6.75
 }
 
 country_traffic_info : .country.info.traffic.speedboat.latvia {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 3.75
+	spawn_ratio: 6.00
 }
 
 country_traffic_info : .country.info.traffic.hymer.latvia {
 	object: traffic.hymer
-	spawn_ratio: 3.75
+	spawn_ratio: 4.50
 }
 
 country_traffic_info : .country.info.traffic.larus.latvia {
 	object: traffic.larus
-	spawn_ratio: 3.75
+	spawn_ratio: 4.50
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.latvia {
 	object: traffic.larus.rack
-	spawn_ratio: 3.75
+	spawn_ratio: 4.50
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.latvia {
 	object: traffic.larus.roof
-	spawn_ratio: 3.75
+	spawn_ratio: 4.50
 }
 }

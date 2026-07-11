@@ -1,0 +1,12 @@
+SiiNunit
+{
+# Enable double and b-double trailers in AI traffic for countries that allow long vehicles
+@include "trailer/scs_curtain_double_traffic.sui"
+@include "trailer/scs_curtain_bdouble_traffic.sui"
+
+@include "trailer/scs_reefer_double_traffic.sui"
+@include "trailer/scs_reefer_bdouble_traffic.sui"
+
+@include "trailer/scs_dryvan_double_traffic.sui"
+@include "trailer/scs_dryvan_bdouble_traffic.sui"
+}

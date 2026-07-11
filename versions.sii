@@ -4,12 +4,6 @@ SiiNunit
 # Maps game versions to specific sub-folders inside the mod package.
 
 package_version_info : .latest {
-	package_name: "latest"
-	informational: true
-}
-
-package_version_info : .universal {
 	package_name: "universal"
-	compatible_versions[]: "1.60.*"
 }
 }

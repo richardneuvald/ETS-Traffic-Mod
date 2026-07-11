@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.croatia {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 11.25
+	spawn_ratio: 22.50
 }
 
 country_traffic_info : .country.info.traffic.speedboat.croatia {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 10
+	spawn_ratio: 20.00
 }
 
 country_traffic_info : .country.info.traffic.hymer.croatia {
 	object: traffic.hymer
-	spawn_ratio: 6.25
+	spawn_ratio: 15.00
 }
 
 country_traffic_info : .country.info.traffic.larus.croatia {
 	object: traffic.larus
-	spawn_ratio: 6.25
+	spawn_ratio: 15.00
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.croatia {
 	object: traffic.larus.rack
-	spawn_ratio: 6.25
+	spawn_ratio: 15.00
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.croatia {
 	object: traffic.larus.roof
-	spawn_ratio: 6.25
+	spawn_ratio: 15.00
 }
 }
