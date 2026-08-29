@@ -1,8 +1,0 @@
-﻿SiiNunit
-{
-# Custom Traffic Density for SERBIA (TrafficMod)
-country_traffic_density : .traffic.density.serbia.trafficmod
-{
-	spawn_frequency_modifier: 0.9
-}
-}

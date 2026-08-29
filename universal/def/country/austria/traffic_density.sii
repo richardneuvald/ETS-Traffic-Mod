@@ -1,8 +1,0 @@
-﻿SiiNunit
-{
-# Custom Traffic Density for AUSTRIA (TrafficMod)
-country_traffic_density : .traffic.density.austria.trafficmod
-{
-	spawn_frequency_modifier: 1.2
-}
-}

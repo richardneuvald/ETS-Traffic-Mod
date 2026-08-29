@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.russia {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 6.75
+	spawn_ratio: 1.5
 }
 
 country_traffic_info : .country.info.traffic.speedboat.russia {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 6.00
+	spawn_ratio: 1
 }
 
 country_traffic_info : .country.info.traffic.hymer.russia {
 	object: traffic.hymer
-	spawn_ratio: 4.50
+	spawn_ratio: 1
 }
 
 country_traffic_info : .country.info.traffic.larus.russia {
 	object: traffic.larus
-	spawn_ratio: 4.50
+	spawn_ratio: 1
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.russia {
 	object: traffic.larus.rack
-	spawn_ratio: 4.50
+	spawn_ratio: 1
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.russia {
 	object: traffic.larus.roof
-	spawn_ratio: 4.50
+	spawn_ratio: 1
 }
 }

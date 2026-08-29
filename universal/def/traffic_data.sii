@@ -9,59 +9,41 @@ SiiNunit
 traffic_data : .traffic.data {
 
 	# Maximum AI vehicle count limit (including trucks). Base game default is 50.
-	# Setting this to 300 allows for dense, realistic highway traffic and proper rush hours.
-	max_vehicle_count: 300
+	# Setting this to 140 allows for dense, realistic highway traffic and proper rush hours.
+	max_vehicle_count: 140
+
+	# Spawn and despawn distance bounds (calibrated for high vehicle density without roadside glitches)
+	spawn_distance_forward: 500.0 	# Minimum distance for forward spawning
+	spawn_distance_backward: 180.0 	# Minimum distance for backward spawning
+	spawn_distance_min: 70.0 		# Minimum distance for close spawning in blind spots
+
+	remove_distance_forward: 650.0  # Far despawn distance in forward direction
+	remove_distance_backward: 220.0 # Far despawn distance in backward direction
+	remove_distance_min: 130.0		# Close despawning distance in blind spots
 
 	# Global AI safety modifier: Valid range <-1.0; 1.0>
-	# -1.0 = Minimum safety (aggressive, short safety distance, tailgating, late/abrupt braking)
-	#  1.0 = Maximum safety (defensive, large safety distance, early/smooth braking)
-	# Default base game is 0.3. A slightly lower value makes traffic feel more dynamic and realistic.
-	ai_safety_modifier: 0.15
+	# Default base game is 0.3. Setting to 0.25 keeps safe following distances while remaining dynamic.
+	ai_safety_modifier: 0.25
 
 	# Global AI patience modifier: Valid range <-1.0; 1.0>
-	# -1.0 = Minimum patience (impatient, frequent overtaking, rapid lane changes, fast horn usage)
-	#  1.0 = Maximum patience (very patient, rarely overtakes, polite yielding, slow horn usage)
-	# Default base game is 0.0. Lowering it slightly increases overtaking on highways and two-lane roads.
-	ai_patience_modifier: -0.3
+	# Default base game is 0.0. Keeps AI patient and predictable, preventing erratic overtakes.
+	ai_patience_modifier: 0.0
 
 	# Horn and blink delay intervals in seconds: (minimum, maximum)
-	# Lower patience causes the AI to select values closer to the minimum.
-	ai_horn_delay: (1.5, 3.5)
-	ai_blink_delay: (2.0, 5.0)
+	ai_horn_delay: (4.0, 8.0)
+	ai_blink_delay: (3.0, 6.0)
 
-	# Yield attributes
-	# AI vehicles will yield to others if blocked or waiting.
-	# ai_yield_max_speed: Maximum speed of yielding vehicle in m/s (lower patience -> lower speed)
-	# ai_yield_wait_time: Minimum wait time before a yield event triggers (lower patience -> higher wait time)
-	# ai_yield_timeout: Maximum duration the yielding vehicle waits before moving on (lower patience -> lower timeout)
-	ai_yield_max_speed: (18.0, 26.0)
-	ai_yield_wait_time: (5.0, 10.0)
-	ai_yield_timeout: (6.0, 10.0)
+	# Yield attributes (Anti-Gridlock & Highway Anti-Stall)
+	# High-speed mainline highway traffic will NOT slam brakes to yield.
+	# Yield events only trigger at slow road speeds (< 18 m/s) after waiting 18-26 seconds.
+	ai_yield_max_speed: (12.0, 18.0)
+	ai_yield_wait_time: (18.0, 26.0)
+	ai_yield_timeout: (3.0, 5.0)
 
 	# AI Lane-changing and Curvature speed tuning for smoother pathfinding
-	ai_speed_coef_curvature: (0.95, 0.85)     # Prevents AI from slamming brakes on highway curves
-	ai_change_lane_time: 1.5                  # Smoother and faster lane changes
-
-	# Spawning and Despawning distances from Cip's mod to prevent pop-in and sudden disappearing
-	spawn_distance_forward: 550.0
-	spawn_distance_backward: 150.0
-	spawn_distance_min: 100.0
-	remove_distance_forward: 650.0
-	remove_distance_backward: 200.0
-	remove_distance_min: 150.0
-
-	# AI Speed & Avoidance coefficients in different weather conditions (Cip's mod settings)
-	ai_low_probability_coef: 0.05
-	ai_avoid_speed_coef: (1.00, 1.35)
-	ai_speed_coef_wetness: (0.85, 0.95)
-	ai_speed_coef_fog: (0.80, 0.90)
-	ai_speed_coef_sunlight: (1.00, 1.15)
-	ai_speed_coef_preferred: (0.88, 1.15)     # 0.88-1.15: Creates natural speed differences and overtaking opportunities
-
-	# Anti-Gridlock parameters - resets or cleans up crashed/stuck AI vehicles faster
-	ai_revive_crash_delay: 0.5
-	ai_revive_delay: (0.2, 0.3)
-	ai_revive_timeout: 0.5
+	ai_speed_coef_curvature: (0.95, 0.90)     # Eliminates phantom emergency braking on highway curves
+	ai_avoid_speed_coef: (0.90, 1.10)         # Smooth avoidance without high-speed darting
+	ai_change_lane_time: 3.5                  # Realistic 3.5s smooth lane changes (prevents tipping & swerving)
 
 	# Drag length limits - virtually shortens long vehicles to make them turn in sharp curves.
 	# Index 0: Vehicles (meters), Index 1: Trailers (meters)

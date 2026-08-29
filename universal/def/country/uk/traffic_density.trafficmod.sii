@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Custom Traffic Density for UK (TrafficMod)
+country_traffic_density : .traffic.density.uk.trafficmod
+{
+	spawn_frequency_modifier: 1.3
+}
+}

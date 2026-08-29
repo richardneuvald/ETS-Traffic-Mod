@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Custom Traffic Density for ROMANIA (TrafficMod)
+country_traffic_density : .traffic.density.romania.trafficmod
+{
+	spawn_frequency_modifier: 0.8
+}
+}

@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.switzerland {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 6.75
+	spawn_ratio: 3.5
 }
 
 country_traffic_info : .country.info.traffic.speedboat.switzerland {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 6.00
+	spawn_ratio: 1
 }
 
 country_traffic_info : .country.info.traffic.hymer.switzerland {
 	object: traffic.hymer
-	spawn_ratio: 4.50
+	spawn_ratio: 2
 }
 
 country_traffic_info : .country.info.traffic.larus.switzerland {
 	object: traffic.larus
-	spawn_ratio: 4.50
+	spawn_ratio: 2
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.switzerland {
 	object: traffic.larus.rack
-	spawn_ratio: 4.50
+	spawn_ratio: 2
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.switzerland {
 	object: traffic.larus.roof
-	spawn_ratio: 4.50
+	spawn_ratio: 2
 }
 }

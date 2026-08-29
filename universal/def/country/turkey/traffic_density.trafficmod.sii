@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Custom Traffic Density for TURKEY (TrafficMod)
+country_traffic_density : .traffic.density.turkey.trafficmod
+{
+	spawn_frequency_modifier: 1.1
+}
+}

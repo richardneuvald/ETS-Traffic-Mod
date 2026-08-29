@@ -1,8 +1,0 @@
-﻿SiiNunit
-{
-# Custom Traffic Density for MONTENEGRO (TrafficMod)
-country_traffic_density : .traffic.density.montenegro.trafficmod
-{
-	spawn_frequency_modifier: 0.8
-}
-}

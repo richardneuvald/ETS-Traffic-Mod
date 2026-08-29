@@ -1,8 +1,0 @@
-﻿SiiNunit
-{
-# Custom Traffic Density for GREECE (TrafficMod)
-country_traffic_density : .traffic.density.greece.trafficmod
-{
-	spawn_frequency_modifier: 1
-}
-}

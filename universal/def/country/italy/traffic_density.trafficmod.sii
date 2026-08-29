@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Custom Traffic Density for ITALY (TrafficMod)
+country_traffic_density : .traffic.density.italy.trafficmod
+{
+	spawn_frequency_modifier: 1.2
+}
+}

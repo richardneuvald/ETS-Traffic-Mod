@@ -5,9 +5,9 @@ traffic_vehicle : traffic.tractor
 	accessories[]: .tractor.fwheel
 	accessories[]: .tractor.rwheel
 
-	max_speed: 22              # Slowed down (original: 30)
-	vehicle_mass: 25000        # Much heavier (original: 15000)
-	engine_power: 120          # Lower power (original: 200)
+	max_speed: 30              # Realistic rural speed
+	vehicle_mass: 15000        # Standard mass prevents hill stalling
+	engine_power: 180          # Adequate engine power for country road inclines
 
 	sound_move[]: "/sound/traffic/truck_eu_2.soundref"
 	sound_horn[]: "/sound/traffic/truck_horn_5.soundref"
@@ -61,9 +61,9 @@ traffic_vehicle : traffic.tractor.gray
 	accessories[]: .tractor.gray.fwheel
 	accessories[]: .tractor.gray.rwheel
 
-	max_speed: 22              # Slowed down (original: 30)
-	vehicle_mass: 25000        # Much heavier (original: 15000)
-	engine_power: 120          # Lower power (original: 200)
+	max_speed: 30              # Realistic rural speed
+	vehicle_mass: 15000        # Standard mass prevents hill stalling
+	engine_power: 180          # Adequate engine power for country road inclines
 
 	sound_move[]: "/sound/traffic/truck_eu_2.soundref"
 	sound_horn[]: "/sound/traffic/truck_horn_5.soundref"

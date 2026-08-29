@@ -1,8 +1,0 @@
-﻿SiiNunit
-{
-# Custom Traffic Density for SLOVAKIA (TrafficMod)
-country_traffic_density : .traffic.density.slovakia.trafficmod
-{
-	spawn_frequency_modifier: 0.8
-}
-}

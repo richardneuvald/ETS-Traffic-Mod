@@ -5,9 +5,9 @@ traffic_vehicle : traffic.mustang.speeder
 	accessories[]: .mustang.speeder.fwheel
 	accessories[]: .mustang.speeder.rwheel
 
-	max_speed: 240
-	vehicle_mass: 1600
-	spawn_ratio: 0.05
+	max_speed: 180
+	vehicle_mass: 1650
+	spawn_ratio: 0.04
 
 	sound_move[]: "/sound/traffic/car_sport_2.soundref"
 	sound_move[]: "/sound/traffic/car_v8_1.soundref"
@@ -53,9 +53,9 @@ traffic_vehicle : traffic.huracan.speeder
 	accessories[]: .huracan.speeder.fwheel
 	accessories[]: .huracan.speeder.rwheel
 
-	max_speed: 260
-	vehicle_mass: 2000
-	spawn_ratio: 0.03
+	max_speed: 190
+	vehicle_mass: 1550
+	spawn_ratio: 0.02
 
 	sound_move[]: "/sound/traffic/car_sport_2.soundref"
 
@@ -99,9 +99,9 @@ traffic_vehicle : traffic.m5.speeder
 	accessories[]: .m5.speeder.fwheel
 	accessories[]: .m5.speeder.rwheel
 
-	max_speed: 230
-	vehicle_mass: 2000
-	spawn_ratio: 0.05
+	max_speed: 180
+	vehicle_mass: 1850
+	spawn_ratio: 0.04
 
 	sound_move[]: "/sound/traffic/car_default_2.soundref"
 	sound_move[]: "/sound/traffic/car_normal_3.soundref"
@@ -147,9 +147,9 @@ traffic_vehicle : traffic.bmw5.police.speeder
 	accessories[]: .bmw5.police.speeder.fwheel
 	accessories[]: .bmw5.police.speeder.rwheel
 
-	max_speed: 210
-	vehicle_mass: 2000
-	spawn_ratio: 0.02
+	max_speed: 175
+	vehicle_mass: 1850
+	spawn_ratio: 0.025
 
 	sound_move[]: "/sound/traffic/car_default_2.soundref"
 	sound_move[]: "/sound/traffic/car_normal_3.soundref"
@@ -188,9 +188,9 @@ traffic_vehicle : traffic.audi_a6.police.speeder
 	accessories[]: .audi_a6.police.speeder.fwheel
 	accessories[]: .audi_a6.police.speeder.rwheel
 
-	max_speed: 210
-	vehicle_mass: 2000
-	spawn_ratio: 0.02
+	max_speed: 175
+	vehicle_mass: 1850
+	spawn_ratio: 0.025
 
 	sound_move[]: "/sound/traffic/car_normal_3.soundref"
 	sound_move[]: "/sound/traffic/car_diesel_2.soundref"

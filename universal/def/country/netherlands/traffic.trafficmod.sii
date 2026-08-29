@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.netherlands {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 6.75
+	spawn_ratio: 4.5
 }
 
 country_traffic_info : .country.info.traffic.speedboat.netherlands {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 6.00
+	spawn_ratio: 2.5
 }
 
 country_traffic_info : .country.info.traffic.hymer.netherlands {
 	object: traffic.hymer
-	spawn_ratio: 4.50
+	spawn_ratio: 2.5
 }
 
 country_traffic_info : .country.info.traffic.larus.netherlands {
 	object: traffic.larus
-	spawn_ratio: 4.50
+	spawn_ratio: 2.5
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.netherlands {
 	object: traffic.larus.rack
-	spawn_ratio: 4.50
+	spawn_ratio: 2.5
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.netherlands {
 	object: traffic.larus.roof
-	spawn_ratio: 4.50
+	spawn_ratio: 2.5
 }
 }

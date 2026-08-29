@@ -1,56 +1,61 @@
 ============================================================
        REALISTIC TRAFFIC PSYCHOLOGY MOD
 ============================================================
-Version: 2.1.0
+Version: 2.2.0
 Compatibility: Euro Truck Simulator 2 (1.40+)
 Category: AI Traffic / Behavior / Density
 Language: English
 
 ------------------------------------------------------------
-MOD OVERVIEW & FEATURES
+MOD OVERVIEW & FEATURES (v2.2.0 Overhaul)
 ------------------------------------------------------------
-This mod is a complete overhaul of the Euro Truck Simulator 2 
+This mod is a complete overhaul of Euro Truck Simulator 2 
 AI traffic spawning, regional densities, and driver behaviors, 
 designed to bring the real-world road habits of Europe into 
 the simulator.
 
-1. AUTOMATED DAILY RUSH HOURS & CONSTANT DENSITY:
-   Traffic density dynamically shifts based on the in-game clock:
-   - Morning Rush: 07:00 - 09:00 (Commute peak at 08:00)
-   - Daytime Constant: 10:00 - 14:00 (Guaranteed minimum of 70+ cars active)
-   - Afternoon Rush: 15:00 - 17:00 (Transit peak at 16:00)
-   - Night Lull: 00:00 - 05:00 (Quiet roads for nocturnal driving)
+1. SMOOTH, REALISTIC AI LANE CHANGING & CURVE DYNAMICS:
+   - Natural 3.5-second lane transitions eliminating erratic swerving,
+     vehicle tipping, or trucks violently rolling sideways.
+   - Smooth curvature handling (ai_speed_coef_curvature) prevents 
+     phantom emergency braking on highway curves and slip roads.
 
-2. BORDER CROSSING & TOLLGATE CHECKPOINT BOTTLENECKS:
-   Significantly increased vehicle spawn rates at border crossing zones
-   and toll plazas. Overrode border_cross, border_cr_s (Schengen), and 
-   tollgate rules to force cars, trucks, and buses to form long, realistic 
-   queues at check gates and toll barriers (such as the BG-GR border).
+2. BALANCED TRAFFIC DENSITY & RUSH HOURS:
+   - Morning Rush: 07:00 - 09:30 (Peak commute at 08:00)
+   - Daytime Flow: 10:00 - 14:30 (Consistent 65+ active cars)
+   - Afternoon Rush: 15:00 - 18:30 (Peak transit at 16:30)
+   - Balanced baseline spawns on 2-lane rural and secondary roads.
 
-3. COUNTRY-SPECIFIC TRAFFIC FLOWS (36 Countries):
-   Custom traffic densities for all 36 countries, ranging from 
-   crowded transit hubs (Germany: 1.4, UK: 1.3) to tranquil scenic 
-   routes (Iceland: 0.4, Norway: 0.5).
+3. 🌙 NIGHT FREIGHT FLOW (Éjszakai Nemzetközi Tranzit):
+   - Passenger car density drops significantly at night (00:00 - 05:00).
+   - Long-distance truck freight transit remains active on highways,
+     capturing the authentic nighttime European trucking atmosphere.
 
-4. COASTAL & RESORT TOURIST TRAFFIC:
-   Vastly increased spawn ratios of caravan trailers, camper vans, 
-   and speedboat trailers in tourist and coastal countries (Italy, 
-   France, Spain, Greece) to reflect holiday-maker flows.
+4. 🚐 DELIVERY VANS & COURIER LOGISTICS:
+   - Increased presence of light and medium delivery vans (Sprinter,
+     Transit, Crafter) across urban centers and expressways.
 
-5. GLOBAL DRIVER PSYCHOLOGY TWEAKS:
-   Adjusted safety and patience factors globally. Drivers are slightly 
-   more assertive, overtake quicker, use horns when blocked, and keep 
-   tighter following distances, making AI feel alive and human.
+5. 🚌 REALISTIC BUS POPULATION:
+   - Rebalanced bus spawn frequencies so highways feature realistic
+     intercity coaches (1-3 at a time) rather than massive convoys.
 
-6. GLOBAL VEHICLE LIMIT INCREASE:
-   Increased the absolute maximum AI vehicle count limit from the default 
-   50 to 150 (via traffic_data.sii). This allows the road network to 
-   physically accommodate the dense rush hour traffic and border queues.
+6. ANTI-DEADLOCK HIGHWAY & ROADWORK YIELD SYSTEM:
+   - Calibrated yield wait times (18-26s) ensure mainline highway 
+     traffic does not slam emergency brakes to let entering cars merge.
+   - AI multi-trailers disabled to prevent roadwork & roundabout jams.
+   - Corrected tractor mass and power to eliminate hill climb stalls.
+
+7. COUNTRY-SPECIFIC TRAFFIC FLOWS & FULL MODULARITY:
+   - Custom densities for all 36 European countries.
+   - 100% modular file naming (traffic_density.trafficmod.sii) ensures
+     seamless compatibility with ProMods, RusMap, and SCS updates.
+   - Balanced tourist flows (campers, caravans, speedboats) in 
+     holiday regions (Croatia, Italy, Spain, France, Greece).
 
 ------------------------------------------------------------
 DEVELOPER
 ------------------------------------------------------------
 Lead Mod Developer: Richard Neuvald
 Psychological Advisor: European Traffic Psychology Consultant
-Release Date: July 2026
+Release Date: August 2026
 Source Repository: TrafficMod Core Configs

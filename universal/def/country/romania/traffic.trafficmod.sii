@@ -4,31 +4,31 @@
 
 country_traffic_info : .country.info.traffic.ontour.romania {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 22.50
+	spawn_ratio: 2
 }
 
 country_traffic_info : .country.info.traffic.speedboat.romania {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 20.00
+	spawn_ratio: 1
 }
 
 country_traffic_info : .country.info.traffic.hymer.romania {
 	object: traffic.hymer
-	spawn_ratio: 15.00
+	spawn_ratio: 1.5
 }
 
 country_traffic_info : .country.info.traffic.larus.romania {
 	object: traffic.larus
-	spawn_ratio: 15.00
+	spawn_ratio: 1.5
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.romania {
 	object: traffic.larus.rack
-	spawn_ratio: 15.00
+	spawn_ratio: 1.5
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.romania {
 	object: traffic.larus.roof
-	spawn_ratio: 15.00
+	spawn_ratio: 1.5
 }
 }
