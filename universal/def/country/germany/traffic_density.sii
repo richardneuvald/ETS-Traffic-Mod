@@ -1,0 +1,8 @@
+﻿SiiNunit
+{
+# Custom Traffic Density for GERMANY (TrafficMod)
+country_traffic_density : .traffic.density.germany.trafficmod
+{
+	spawn_frequency_modifier: 1.4
+}
+}

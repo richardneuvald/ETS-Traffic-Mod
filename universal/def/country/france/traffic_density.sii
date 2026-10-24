@@ -1,0 +1,8 @@
+﻿SiiNunit
+{
+# Custom Traffic Density for FRANCE (TrafficMod)
+country_traffic_density : .traffic.density.france.trafficmod
+{
+	spawn_frequency_modifier: 1.1
+}
+}

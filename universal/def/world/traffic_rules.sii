@@ -832,6 +832,10 @@ traffic_rule_data : traffic_rule.tollgate
 	additional_rules[]: traffic_rule.excl_nav
 	additional_rules[]: traffic_rule.no_tow
 
+	additional_rules[]: traffic_rule.s_car_b
+	additional_rules[]: traffic_rule.s_truck_b
+	additional_rules[]: traffic_rule.s_bus_b
+
 	editor_allow_traffic_areas: true
 }
 

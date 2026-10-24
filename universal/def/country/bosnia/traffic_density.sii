@@ -1,0 +1,8 @@
+﻿SiiNunit
+{
+# Custom Traffic Density for BOSNIA (TrafficMod)
+country_traffic_density : .traffic.density.bosnia.trafficmod
+{
+	spawn_frequency_modifier: 0.8
+}
+}

@@ -20,18 +20,7 @@ traffic_vehicle : traffic.punto.italy
 	tags[]: common
 	tags[]: italy               # Custom tag to target country spawns
 
-	driver_model[]: "/vehicle/driver/ai_0.pmd"
-	driver_model[]: "/vehicle/driver/ai_1.pmd"
-	driver_model[]: "/vehicle/driver/ai_2.pmd"
-	driver_model[]: "/vehicle/driver/ai_3.pmd"
-	driver_model[]: "/vehicle/driver/ai_4.pmd"
-	driver_model[]: "/vehicle/driver/ai_5.pmd"
-	driver_model[]: "/vehicle/driver/ai_6.pmd"
-	driver_model[]: "/vehicle/driver/ai_7.pmd"
-	driver_model[]: "/vehicle/driver/ai_8.pmd"
-	driver_model[]: "/vehicle/driver/ai_9.pmd"
-	driver_model[]: "/vehicle/driver/ai_10.pmd"
-	driver_model[]: "/vehicle/driver/ai_11.pmd"
+	@include "drivers_generic.sui"
 }
 
 vehicle_accessory: .punto.italy.chassis
