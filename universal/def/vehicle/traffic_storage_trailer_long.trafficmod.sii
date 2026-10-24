@@ -1,4 +1,0 @@
-SiiNunit
-{
-# Multi-trailers (double/b-double) in AI traffic are disabled to prevent AI pathfinding deadlocks in roadworks, roundabouts, and tollbooths.
-}

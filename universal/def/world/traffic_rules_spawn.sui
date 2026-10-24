@@ -145,21 +145,30 @@ traffic_rule_data : traffic_rule.s_car_uh
 	str_params[]: "lanes: 0.5 0.3 0.2"
 	str_params[]: "car"
 
-	num_params[]: 6.0	# 6:00
-	num_params[]: 2.0	# frequency
-	num_params[]: 50	# count limit
+	# Morning Rush Hour commute in metropolitan hubs
+	num_params[]: 8.0	# 8:00
+	num_params[]: 4.8	# frequency
+	num_params[]: 90	# count limit
 
+	# Daytime constant business traffic
 	num_params[]: 12.0 	# 12:00
-	num_params[]: 1.0	# frequency
-	num_params[]: 50	# count limit
+	num_params[]: 3.0	# frequency
+	num_params[]: 65	# count limit
 
-	num_params[]: 17.0	# 17:00
+	# Afternoon / Evening peak transit
+	num_params[]: 16.5	# 16:30
+	num_params[]: 5.2	# frequency
+	num_params[]: 100	# count limit
+
+	# Evening leisure traffic
+	num_params[]: 21.0	# 21:00
 	num_params[]: 2.0	# frequency
-	num_params[]: 50	# count limit
+	num_params[]: 45	# count limit
 
-	num_params[]: 0.0	# 00:00
-	num_params[]: 0.6	# frequency
-	num_params[]: 35	# count limit
+	# Late night lull
+	num_params[]: 2.0	# 2:00
+	num_params[]: 0.25	# frequency
+	num_params[]: 10	# count limit
 }
 
 traffic_rule_data : traffic_rule.s_car_cs_u
@@ -216,24 +225,32 @@ traffic_rule_data : traffic_rule.s_car_c_u
 
 traffic_rule_data : traffic_rule.s_trl_u
 {
-	# name: "Spawn density light trucks urban"
+	# name: "Spawn density light trucks urban (Delivery & Courier logistics)"
 
 	rule: "density"
 
 	str_params[]: "lanes: 0.5 0.3 0.2"
 	str_params[]: "truck_light"
 
-	num_params[]: 6.0	# 6:00
-	num_params[]: 0.08	# frequency
-	num_params[]: 4		# count limit
+	# Morning logistics & delivery dispatch
+	num_params[]: 8.0	# 8:00
+	num_params[]: 0.25	# frequency
+	num_params[]: 6		# count limit
 
+	# Midday express courier & parcel rush
+	num_params[]: 13.0	# 13:00
+	num_params[]: 0.30	# frequency
+	num_params[]: 7		# count limit
+
+	# Late afternoon delivery round completion
 	num_params[]: 17.0	# 17:00
-	num_params[]: 0.08	# frequency
-	num_params[]: 4		# count limit
+	num_params[]: 0.20	# frequency
+	num_params[]: 5		# count limit
 
+	# Night lull
 	num_params[]: 0.0	# 00:00
-	num_params[]: 0.08	# frequency
-	num_params[]: 2		# count limit
+	num_params[]: 0.04	# frequency
+	num_params[]: 1		# count limit
 }
 
 traffic_rule_data : traffic_rule.s_trl_r

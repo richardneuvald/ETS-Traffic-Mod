@@ -1,8 +1,0 @@
-SiiNunit
-{
-# Custom Traffic Density for NORWAY (TrafficMod)
-country_traffic_density : .traffic.density.norway.trafficmod
-{
-	spawn_frequency_modifier: 0.5
-}
-}

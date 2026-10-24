@@ -1,34 +1,34 @@
-﻿SiiNunit
+SiiNunit
 {
 # Custom Holiday & Resort Traffic Spawn Ratios for MONTENEGRO (TrafficMod)
 
 country_traffic_info : .country.info.traffic.ontour.montenegro {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 3.5
+	spawn_frequency: 3.5
 }
 
 country_traffic_info : .country.info.traffic.speedboat.montenegro {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 3
+	spawn_frequency: 3.0
 }
 
 country_traffic_info : .country.info.traffic.hymer.montenegro {
 	object: traffic.hymer
-	spawn_ratio: 1.5
+	spawn_frequency: 1.5
 }
 
 country_traffic_info : .country.info.traffic.larus.montenegro {
 	object: traffic.larus
-	spawn_ratio: 1.5
+	spawn_frequency: 1.5
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.montenegro {
 	object: traffic.larus.rack
-	spawn_ratio: 1.5
+	spawn_frequency: 1.5
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.montenegro {
 	object: traffic.larus.roof
-	spawn_ratio: 1.5
+	spawn_frequency: 1.5
 }
 }

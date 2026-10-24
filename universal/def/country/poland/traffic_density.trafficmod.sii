@@ -1,8 +1,0 @@
-SiiNunit
-{
-# Custom Traffic Density for POLAND (TrafficMod)
-country_traffic_density : .traffic.density.poland.trafficmod
-{
-	spawn_frequency_modifier: 0.9
-}
-}

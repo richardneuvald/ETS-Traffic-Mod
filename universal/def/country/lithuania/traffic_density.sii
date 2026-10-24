@@ -1,8 +1,0 @@
-﻿SiiNunit
-{
-# Custom Traffic Density for LITHUANIA (TrafficMod)
-country_traffic_density : .traffic.density.lithuania.trafficmod
-{
-	spawn_frequency_modifier: 0.7
-}
-}

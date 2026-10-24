@@ -1,15 +1,18 @@
 SiiNunit
 {
 # Manifest File for Euro Truck Simulator 2 Mod Manager
-# Defines mod version, categories, icon, and description file.
+# Defines mod version, display name, categories, icon, and description file.
 
 mod_package : .package.trafficmod {
 
+	# Package name displayed in the Mod Manager list
+	display_name: "RoadPulse - Realistic European Traffic & Behavior Overhaul"
+
 	# Mod version
-	package_version: "1.0.0"
+	package_version: "2.3.0"
 
 	# Developer details (Author)
-	author: "ETS2 Traffic Modding Team"
+	author: "Richard Neuvald (NR-SkaterBoy)"
 
 	# Mod category in the selection list
 	category[]: "ai_traffic"

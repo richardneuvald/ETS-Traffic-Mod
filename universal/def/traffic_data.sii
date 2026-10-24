@@ -1,42 +1,62 @@
 SiiNunit
 {
-# Global Traffic Behavior Settings for TrafficMod
-# Note: In Euro Truck Simulator 2, behavior parameters like safety and patience modifiers 
-# are global. This file template sets up the baseline. Country-specific behavior is 
-# simulated by pairing these globals with custom speed limits, country-specific vehicle 
-# spawns (with different max speeds/masses), and traffic density files.
+# Global Traffic Behavior & AI Physics Settings for RoadPulse / TrafficMod
+# Fully calibrated for modern Euro Truck Simulator 2 (1.40 - 1.53+)
 
 traffic_data : .traffic.data {
 
 	# Maximum AI vehicle count limit (including trucks). Base game default is 50.
-	# Setting this to 150 allows for dense, realistic highway traffic and proper rush hours.
+	# Setting this to 150 allows for dense, realistic highway traffic and proper rush hours without CPU bottlenecking.
 	max_vehicle_count: 150
+
+	# Multiplayer Convoy mode limits (supported in ETS2 1.41 - 1.53+)
+	max_multiplayer_vehicle_count: 300
+	max_multiplayer_vehicles_per_player: 120
+	max_multiplayer_vehicles_player_spawn: 90
 
 	# Global AI safety modifier: Valid range <-1.0; 1.0>
 	# -1.0 = Minimum safety (aggressive, short safety distance, tailgating, late/abrupt braking)
 	#  1.0 = Maximum safety (defensive, large safety distance, early/smooth braking)
-	# Default base game is 0.3. A slightly lower value makes traffic feel more dynamic and realistic.
+	# Calibrated to 0.1 for dynamic and lively European driving behavior.
 	ai_safety_modifier: 0.1
 
 	# Global AI patience modifier: Valid range <-1.0; 1.0>
 	# -1.0 = Minimum patience (impatient, frequent overtaking, rapid lane changes, fast horn usage)
 	#  1.0 = Maximum patience (very patient, rarely overtakes, polite yielding, slow horn usage)
-	# Default base game is 0.0. Lowering it slightly increases overtaking on highways and two-lane roads.
+	# Calibrated to -0.1 to facilitate natural overtaking maneuvers on 2-lane roads and highways.
 	ai_patience_modifier: -0.1
 
+	# AI Safe Distance parameters (in meters) - prevents bumper-to-bumper phantom jams and collisions
+	ai_safe_distance_car: 2.2
+	ai_safe_distance_truck: 4.5
+	ai_safe_distance_trailer: 6.0
+	ai_safe_distance_crash: 8.0
+
+	# Smooth lane changing dynamics (in seconds / meters)
+	# Natural 3.5-second lane transitions eliminating erratic swerving, vehicle tipping, or rollover.
+	ai_change_lane_time: 3.5
+	ai_change_lane_distance: 12.0
+	ai_overtake_time: 8.5
+
+	# Smooth curvature speed scaling: (mild_curves, sharp_curves/roundabouts)
+	# Prevents phantom emergency braking on highway curves and slip roads while keeping roundabout navigation realistic.
+	ai_speed_coef_curvature: (0.92, 0.78)
+
 	# Horn and blink delay intervals in seconds: (minimum, maximum)
-	# Lower patience causes the AI to select values closer to the minimum.
 	ai_horn_delay: (3.0, 7.0)
 	ai_blink_delay: (2.0, 5.0)
 
 	# Yield attributes
 	# AI vehicles will yield to others if blocked or waiting.
-	# ai_yield_max_speed: Maximum speed of yielding vehicle in m/s (lower patience -> lower speed)
-	# ai_yield_wait_time: Minimum wait time before a yield event triggers (lower patience -> higher wait time)
-	# ai_yield_timeout: Maximum duration the yielding vehicle waits before moving on (lower patience -> lower timeout)
+	# ai_yield_max_speed: Maximum speed of yielding vehicle in m/s (approx 65-90 km/h)
+	# ai_yield_wait_time: Wait time before a yield event triggers (calibrated to prevent sudden stops on motorways)
+	# ai_yield_timeout: Maximum duration the yielding vehicle waits before proceeding
 	ai_yield_max_speed: (18.0, 26.0)
 	ai_yield_wait_time: (15.0, 25.0)
 	ai_yield_timeout: (3.0, 5.0)
+
+	# Intersection right-of-way hesitation reduction
+	ai_cross_priority_wait_time: (0.15, 0.35)
 
 	# Drag length limits - virtually shortens long vehicles to make them turn in sharp curves.
 	# Index 0: Vehicles (meters), Index 1: Trailers (meters)

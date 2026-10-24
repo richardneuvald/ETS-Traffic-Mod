@@ -1,8 +1,0 @@
-﻿SiiNunit
-{
-# Custom Traffic Density for ESTONIA (TrafficMod)
-country_traffic_density : .traffic.density.estonia.trafficmod
-{
-	spawn_frequency_modifier: 0.7
-}
-}

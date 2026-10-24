@@ -140,7 +140,7 @@ vehicle_wheel_accessory: .m5.speeder.rwheel
 	data_path: "/def/vehicle/ai_wheel/rear_18in.sii"
 }
 
-# Police BMW 5 Speeder (Highway Patrol)
+# Police BMW 5 Speeder (Highway Patrol - Swiss Police)
 traffic_vehicle : traffic.bmw5.police.speeder
 {
 	accessories[]: .bmw5.police.speeder.chassis
@@ -149,7 +149,8 @@ traffic_vehicle : traffic.bmw5.police.speeder
 
 	max_speed: 175
 	vehicle_mass: 1850
-	spawn_ratio: 0.025
+	# Set to 0.0 globally so it only spawns via country_traffic_info in Switzerland
+	spawn_ratio: 0.0
 
 	sound_move[]: "/sound/traffic/car_default_2.soundref"
 	sound_move[]: "/sound/traffic/car_normal_3.soundref"
@@ -181,7 +182,7 @@ vehicle_wheel_accessory: .bmw5.police.speeder.rwheel
 	data_path: "/def/vehicle/ai_wheel/rear_18in_3.sii"
 }
 
-# Police Audi A6 Speeder (Highway Patrol)
+# Police Audi A6 Speeder (Highway Patrol - Belgian Police)
 traffic_vehicle : traffic.audi_a6.police.speeder
 {
 	accessories[]: .audi_a6.police.speeder.chassis
@@ -190,7 +191,8 @@ traffic_vehicle : traffic.audi_a6.police.speeder
 
 	max_speed: 175
 	vehicle_mass: 1850
-	spawn_ratio: 0.025
+	# Set to 0.0 globally so it only spawns via country_traffic_info in Belgium
+	spawn_ratio: 0.0
 
 	sound_move[]: "/sound/traffic/car_normal_3.soundref"
 	sound_move[]: "/sound/traffic/car_diesel_2.soundref"

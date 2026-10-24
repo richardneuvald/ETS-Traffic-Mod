@@ -1,34 +1,40 @@
-﻿SiiNunit
+SiiNunit
 {
 # Custom Holiday & Resort Traffic Spawn Ratios for ITALY (TrafficMod)
 
 country_traffic_info : .country.info.traffic.ontour.italy {
 	object: trailer.ai_car.ontour
-	spawn_ratio: 5
+	spawn_frequency: 5.0
 }
 
 country_traffic_info : .country.info.traffic.speedboat.italy {
 	object: trailer.ai_car.speedboat
-	spawn_ratio: 4
+	spawn_frequency: 4.0
 }
 
 country_traffic_info : .country.info.traffic.hymer.italy {
 	object: traffic.hymer
-	spawn_ratio: 3
+	spawn_frequency: 3.0
 }
 
 country_traffic_info : .country.info.traffic.larus.italy {
 	object: traffic.larus
-	spawn_ratio: 3
+	spawn_frequency: 3.0
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.italy {
 	object: traffic.larus.rack
-	spawn_ratio: 3
+	spawn_frequency: 3.0
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.italy {
 	object: traffic.larus.roof
-	spawn_ratio: 3
+	spawn_frequency: 3.0
+}
+
+# Country-specific Italian aggressive hatchback variant
+country_traffic_info : .country.info.traffic.punto.italy {
+	object: traffic.punto.italy
+	spawn_frequency: 4.0
 }
 }

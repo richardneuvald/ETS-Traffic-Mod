@@ -1,8 +1,0 @@
-SiiNunit
-{
-# Custom Traffic Density for KOSOVO (TrafficMod)
-country_traffic_density : .traffic.density.kosovo.trafficmod
-{
-	spawn_frequency_modifier: 0.8
-}
-}

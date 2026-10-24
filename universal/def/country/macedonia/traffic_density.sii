@@ -1,8 +1,0 @@
-﻿SiiNunit
-{
-# Custom Traffic Density for MACEDONIA (TrafficMod)
-country_traffic_density : .traffic.density.macedonia.trafficmod
-{
-	spawn_frequency_modifier: 0.8
-}
-}
