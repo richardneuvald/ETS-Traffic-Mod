@@ -1,0 +1,5 @@
+SiiNunit
+{
+# Agricultural tractor overhaul for realistic rural queues and hill climb power
+@include "ai/tractor.sui"
+}

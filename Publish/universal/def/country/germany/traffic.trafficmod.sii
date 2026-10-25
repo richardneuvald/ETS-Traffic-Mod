@@ -1,0 +1,50 @@
+SiiNunit
+{
+# Custom Holiday & Resort Traffic Spawn Ratios for GERMANY (TrafficMod)
+
+country_traffic_info : .country.info.traffic.ontour.germany {
+	object: trailer.ai_car.ontour
+	spawn_frequency: 3.0
+}
+
+country_traffic_info : .country.info.traffic.speedboat.germany {
+	object: trailer.ai_car.speedboat
+	spawn_frequency: 1.5
+}
+
+country_traffic_info : .country.info.traffic.hymer.germany {
+	object: traffic.hymer
+	spawn_frequency: 2.0
+}
+
+country_traffic_info : .country.info.traffic.larus.germany {
+	object: traffic.larus
+	spawn_frequency: 2.0
+}
+
+country_traffic_info : .country.info.traffic.larus_rack.germany {
+	object: traffic.larus.rack
+	spawn_frequency: 2.0
+}
+
+country_traffic_info : .country.info.traffic.larus_roof.germany {
+	object: traffic.larus.roof
+	spawn_frequency: 2.0
+}
+
+# German Autobahn High-Speed Cruisers
+country_traffic_info : .country.info.traffic.mustang.speeder.germany {
+	object: traffic.mustang.speeder
+	spawn_frequency: 2.0
+}
+
+country_traffic_info : .country.info.traffic.m5.speeder.germany {
+	object: traffic.m5.speeder
+	spawn_frequency: 2.5
+}
+
+country_traffic_info : .country.info.traffic.huracan.speeder.germany {
+	object: traffic.huracan.speeder
+	spawn_frequency: 1.2
+}
+}
