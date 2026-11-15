@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Country-wide spawn frequency for LITHUANIA (RoadPulse)
+country_traffic_density : .traffic.density.lithuania.roadpulse
+{
+	spawn_frequency_modifier: 0.75
+}
+}

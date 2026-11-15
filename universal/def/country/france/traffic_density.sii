@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Country-wide spawn frequency for FRANCE (RoadPulse)
+country_traffic_density : .traffic.density.france.roadpulse
+{
+	spawn_frequency_modifier: 1
+}
+}

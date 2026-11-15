@@ -4,31 +4,42 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.iceland {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 3.5
+	spawn_ratio: 0.70
 }
 
 country_traffic_info : .country.info.traffic.speedboat.iceland {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 1.5
+	spawn_ratio: 0.15
 }
 
 country_traffic_info : .country.info.traffic.hymer.iceland {
 	object: traffic.hymer
-	spawn_frequency: 4.0
+	spawn_ratio: 0.60
 }
 
 country_traffic_info : .country.info.traffic.larus.iceland {
 	object: traffic.larus
-	spawn_frequency: 4.0
+	spawn_ratio: 0.60
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.iceland {
 	object: traffic.larus.rack
-	spawn_frequency: 4.0
+	spawn_ratio: 0.60
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.iceland {
 	object: traffic.larus.roof
-	spawn_frequency: 4.0
+	spawn_ratio: 0.60
+}
+
+# Local vehicle mix
+country_traffic_info : .country.info.traffic.rp.tunient.suv.premium_25.iceland {
+	object: traffic.tunient.suv.premium_25
+	spawn_ratio: 1.50
+}
+
+country_traffic_info : .country.info.traffic.rp.proseld.suv.midclass_24.iceland {
+	object: traffic.proseld.suv.midclass_24
+	spawn_ratio: 1.50
 }
 }

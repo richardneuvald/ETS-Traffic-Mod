@@ -4,31 +4,31 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.denmark {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 4.0
+	spawn_ratio: 0.80
 }
 
 country_traffic_info : .country.info.traffic.speedboat.denmark {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 2.0
+	spawn_ratio: 0.20
 }
 
 country_traffic_info : .country.info.traffic.hymer.denmark {
 	object: traffic.hymer
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 
 country_traffic_info : .country.info.traffic.larus.denmark {
 	object: traffic.larus
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.denmark {
 	object: traffic.larus.rack
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.denmark {
 	object: traffic.larus.roof
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 }

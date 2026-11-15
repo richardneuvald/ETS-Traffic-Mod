@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Country-wide spawn frequency for DENMARK (RoadPulse)
+country_traffic_density : .traffic.density.denmark.roadpulse
+{
+	spawn_frequency_modifier: 0.95
+}
+}

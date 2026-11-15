@@ -4,37 +4,58 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.italy {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 5.0
+	spawn_ratio: 1.00
 }
 
 country_traffic_info : .country.info.traffic.speedboat.italy {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 4.0
+	spawn_ratio: 0.40
 }
 
 country_traffic_info : .country.info.traffic.hymer.italy {
 	object: traffic.hymer
-	spawn_frequency: 3.0
+	spawn_ratio: 0.45
 }
 
 country_traffic_info : .country.info.traffic.larus.italy {
 	object: traffic.larus
-	spawn_frequency: 3.0
+	spawn_ratio: 0.45
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.italy {
 	object: traffic.larus.rack
-	spawn_frequency: 3.0
+	spawn_ratio: 0.45
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.italy {
 	object: traffic.larus.roof
-	spawn_frequency: 3.0
+	spawn_ratio: 0.45
 }
 
 # Country-specific Italian aggressive hatchback variant
 country_traffic_info : .country.info.traffic.punto.italy {
 	object: traffic.punto.italy
-	spawn_frequency: 4.0
+	spawn_ratio: 1.00
+}
+
+# Local vehicle mix
+country_traffic_info : .country.info.traffic.rp.panda.italy {
+	object: traffic.panda
+	spawn_ratio: 3.00
+}
+
+country_traffic_info : .country.info.traffic.rp.500l.italy {
+	object: traffic.500l
+	spawn_ratio: 2.00
+}
+
+country_traffic_info : .country.info.traffic.rp.ypsilon.italy {
+	object: traffic.ypsilon
+	spawn_ratio: 2.00
+}
+
+country_traffic_info : .country.info.traffic.rp.giulietta.italy {
+	object: traffic.giulietta
+	spawn_ratio: 2.00
 }
 }

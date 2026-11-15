@@ -4,31 +4,47 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.hungary {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 2.5
+	spawn_ratio: 0.50
 }
 
 country_traffic_info : .country.info.traffic.speedboat.hungary {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 1.2
+	spawn_ratio: 0.12
 }
 
 country_traffic_info : .country.info.traffic.hymer.hungary {
 	object: traffic.hymer
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
 }
 
 country_traffic_info : .country.info.traffic.larus.hungary {
 	object: traffic.larus
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.hungary {
 	object: traffic.larus.rack
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.hungary {
 	object: traffic.larus.roof
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
+}
+
+# Local vehicle mix
+country_traffic_info : .country.info.traffic.rp.a80.hungary {
+	object: traffic.a80
+	spawn_ratio: 0.30
+}
+
+country_traffic_info : .country.info.traffic.rp.duster.hungary {
+	object: traffic.duster
+	spawn_ratio: 2.00
+}
+
+country_traffic_info : .country.info.traffic.rp.mk2.hungary {
+	object: traffic.mk2
+	spawn_ratio: 0.20
 }
 }

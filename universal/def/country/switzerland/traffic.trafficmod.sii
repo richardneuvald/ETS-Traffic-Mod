@@ -4,37 +4,37 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.switzerland {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 3.5
+	spawn_ratio: 0.70
 }
 
 country_traffic_info : .country.info.traffic.speedboat.switzerland {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 1.0
+	spawn_ratio: 0.10
 }
 
 country_traffic_info : .country.info.traffic.hymer.switzerland {
 	object: traffic.hymer
-	spawn_frequency: 2.0
+	spawn_ratio: 0.30
 }
 
 country_traffic_info : .country.info.traffic.larus.switzerland {
 	object: traffic.larus
-	spawn_frequency: 2.0
+	spawn_ratio: 0.30
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.switzerland {
 	object: traffic.larus.rack
-	spawn_frequency: 2.0
+	spawn_ratio: 0.30
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.switzerland {
 	object: traffic.larus.roof
-	spawn_frequency: 2.0
+	spawn_ratio: 0.30
 }
 
 # Swiss Highway Patrol Police Speeder
 country_traffic_info : .country.info.traffic.bmw5.police.speeder.switzerland {
 	object: traffic.bmw5.police.speeder
-	spawn_frequency: 1.0
+	spawn_ratio: 1.00
 }
 }

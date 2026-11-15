@@ -9,7 +9,7 @@ mod_package : .package.trafficmod {
 	display_name: "RoadPulse - Realistic European Traffic & Behavior Overhaul"
 
 	# Mod version
-	package_version: "2.3.0"
+	package_version: "3.0.0"
 
 	# Developer details (Author)
 	author: "Richard Neuvald (NR-SkaterBoy)"

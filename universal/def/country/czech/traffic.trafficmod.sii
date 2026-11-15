@@ -4,31 +4,37 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.czech {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 2.5
+	spawn_ratio: 0.50
 }
 
 country_traffic_info : .country.info.traffic.speedboat.czech {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 1.0
+	spawn_ratio: 0.10
 }
 
 country_traffic_info : .country.info.traffic.hymer.czech {
 	object: traffic.hymer
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
 }
 
 country_traffic_info : .country.info.traffic.larus.czech {
 	object: traffic.larus
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.czech {
 	object: traffic.larus.rack
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.czech {
 	object: traffic.larus.roof
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
+}
+
+# Local vehicle mix
+country_traffic_info : .country.info.traffic.rp.fabia.czech {
+	object: traffic.fabia
+	spawn_ratio: 3.00
 }
 }

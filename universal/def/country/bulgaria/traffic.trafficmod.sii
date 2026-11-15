@@ -4,31 +4,47 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.bulgaria {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 2.0
+	spawn_ratio: 0.40
 }
 
 country_traffic_info : .country.info.traffic.speedboat.bulgaria {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 1.5
+	spawn_ratio: 0.15
 }
 
 country_traffic_info : .country.info.traffic.hymer.bulgaria {
 	object: traffic.hymer
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
 }
 
 country_traffic_info : .country.info.traffic.larus.bulgaria {
 	object: traffic.larus
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.bulgaria {
 	object: traffic.larus.rack
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.bulgaria {
 	object: traffic.larus.roof
-	spawn_frequency: 1.5
+	spawn_ratio: 0.22
+}
+
+# Local vehicle mix
+country_traffic_info : .country.info.traffic.rp.mendward.x_124.bulgaria {
+	object: traffic.mendward.x_124
+	spawn_ratio: 1.00
+}
+
+country_traffic_info : .country.info.traffic.rp.a80.bulgaria {
+	object: traffic.a80
+	spawn_ratio: 0.50
+}
+
+country_traffic_info : .country.info.traffic.rp.duster.bulgaria {
+	object: traffic.duster
+	spawn_ratio: 2.00
 }
 }

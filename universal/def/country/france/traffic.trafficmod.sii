@@ -4,31 +4,31 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.france {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 4.5
+	spawn_ratio: 0.90
 }
 
 country_traffic_info : .country.info.traffic.speedboat.france {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 3.5
+	spawn_ratio: 0.35
 }
 
 country_traffic_info : .country.info.traffic.hymer.france {
 	object: traffic.hymer
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 
 country_traffic_info : .country.info.traffic.larus.france {
 	object: traffic.larus
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.france {
 	object: traffic.larus.rack
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.france {
 	object: traffic.larus.roof
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 }

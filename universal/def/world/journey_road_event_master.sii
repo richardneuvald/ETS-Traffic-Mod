@@ -1,0 +1,27 @@
+SiiNunit
+{
+# RoadPulse: random road event frequency (accidents, roadworks, police, wildlife).
+# REPLACES /def/world/journey_road_event_master.sii (ETS2 1.62: 0.02 / 0.2 / 0.6).
+# Road events are pre-built static scenes, so a higher probability adds life
+# for almost no CPU cost. Events stay limited to the countries and road types
+# the base game defines for them; country-specific scenes are not extended.
+
+journey_events_road_event_data : .master
+{
+	# Set 0: sparse events, at least 1 km apart. Base 0.02.
+	max_road_events_count[0]: 100
+	min_road_events_distance[0]: 1000.0
+	probability[0]: 0.03
+
+	# Set 1: frequent events, may be close together. Base 0.2.
+	max_road_events_count[1]: 100
+	min_road_events_distance[1]: 30.0
+	probability[1]: 0.26
+
+	# Set 2: area events. Unchanged.
+	max_road_events_count[2]: 1
+	min_road_events_distance[2]: 500.0
+	probability[2]: 0.6  # probability of spawning area event either in enabled or disabled state
+}
+
+}

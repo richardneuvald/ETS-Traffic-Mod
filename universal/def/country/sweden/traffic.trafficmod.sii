@@ -4,31 +4,43 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.sweden {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 4.5
+	spawn_ratio: 0.90
 }
 
 country_traffic_info : .country.info.traffic.speedboat.sweden {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 2.5
+	spawn_ratio: 0.25
 }
 
 country_traffic_info : .country.info.traffic.hymer.sweden {
 	object: traffic.hymer
-	spawn_frequency: 3.5
+	spawn_ratio: 0.53
 }
 
 country_traffic_info : .country.info.traffic.larus.sweden {
 	object: traffic.larus
-	spawn_frequency: 3.5
+	spawn_ratio: 0.53
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.sweden {
 	object: traffic.larus.rack
-	spawn_frequency: 3.5
+	spawn_ratio: 0.53
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.sweden {
 	object: traffic.larus.roof
-	spawn_frequency: 3.5
+	spawn_ratio: 0.53
+}
+
+# Local vehicle mix
+country_traffic_info : .country.info.traffic.rp.xc60.sweden {
+	object: traffic.xc60
+	spawn_ratio: 2.00
+}
+
+
+country_traffic_info : .country.info.traffic.rp.voltse.sweden {
+	object: traffic.voltse
+	spawn_ratio: 1.00
 }
 }

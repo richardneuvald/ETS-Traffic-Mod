@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Country-wide spawn frequency for BOSNIA (RoadPulse)
+country_traffic_density : .traffic.density.bosnia.roadpulse
+{
+	spawn_frequency_modifier: 0.7
+}
+}

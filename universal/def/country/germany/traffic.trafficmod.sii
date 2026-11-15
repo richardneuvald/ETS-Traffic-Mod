@@ -4,47 +4,63 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.germany {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 3.0
+	spawn_ratio: 0.60
 }
 
 country_traffic_info : .country.info.traffic.speedboat.germany {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 1.5
+	spawn_ratio: 0.15
 }
 
 country_traffic_info : .country.info.traffic.hymer.germany {
 	object: traffic.hymer
-	spawn_frequency: 2.0
+	spawn_ratio: 0.30
 }
 
 country_traffic_info : .country.info.traffic.larus.germany {
 	object: traffic.larus
-	spawn_frequency: 2.0
+	spawn_ratio: 0.30
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.germany {
 	object: traffic.larus.rack
-	spawn_frequency: 2.0
+	spawn_ratio: 0.30
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.germany {
 	object: traffic.larus.roof
-	spawn_frequency: 2.0
+	spawn_ratio: 0.30
 }
 
 # German Autobahn High-Speed Cruisers
 country_traffic_info : .country.info.traffic.mustang.speeder.germany {
 	object: traffic.mustang.speeder
-	spawn_frequency: 2.0
+	spawn_ratio: 0.10
 }
 
 country_traffic_info : .country.info.traffic.m5.speeder.germany {
 	object: traffic.m5.speeder
-	spawn_frequency: 2.5
+	spawn_ratio: 0.15
 }
 
 country_traffic_info : .country.info.traffic.huracan.speeder.germany {
 	object: traffic.huracan.speeder
-	spawn_frequency: 1.2
+	spawn_ratio: 0.03
+}
+
+# Local vehicle mix
+country_traffic_info : .country.info.traffic.rp.stepron.sedan.premium_23.germany {
+	object: traffic.stepron.sedan.premium_23
+	spawn_ratio: 1.50
+}
+
+country_traffic_info : .country.info.traffic.rp.voltison.s_23.sedan.germany {
+	object: traffic.voltison.s_23.sedan
+	spawn_ratio: 1.00
+}
+
+country_traffic_info : .country.info.traffic.rp.voltse.germany {
+	object: traffic.voltse
+	spawn_ratio: 0.70
 }
 }

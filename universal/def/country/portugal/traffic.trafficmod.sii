@@ -4,31 +4,37 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.portugal {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 4.0
+	spawn_ratio: 0.80
 }
 
 country_traffic_info : .country.info.traffic.speedboat.portugal {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 3.0
+	spawn_ratio: 0.30
 }
 
 country_traffic_info : .country.info.traffic.hymer.portugal {
 	object: traffic.hymer
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 
 country_traffic_info : .country.info.traffic.larus.portugal {
 	object: traffic.larus
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.portugal {
 	object: traffic.larus.rack
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.portugal {
 	object: traffic.larus.roof
-	spawn_frequency: 2.5
+	spawn_ratio: 0.38
+}
+
+# Local vehicle mix
+country_traffic_info : .country.info.traffic.rp.seat.portugal {
+	object: traffic.seat
+	spawn_ratio: 3.00
 }
 }

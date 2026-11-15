@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Country-wide spawn frequency for SPAIN (RoadPulse)
+country_traffic_density : .traffic.density.spain.roadpulse
+{
+	spawn_frequency_modifier: 0.9
+}
+}

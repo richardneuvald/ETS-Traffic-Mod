@@ -1,0 +1,5 @@
+SiiNunit
+{
+# Highway patrol units (spawned per country via country_traffic_info)
+@include "ai/police_speeders.sui"
+}

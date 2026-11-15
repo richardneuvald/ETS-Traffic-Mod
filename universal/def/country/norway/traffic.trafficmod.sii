@@ -4,31 +4,42 @@ SiiNunit
 
 country_traffic_info : .country.info.traffic.ontour.norway {
 	object: trailer.ai_car.ontour
-	spawn_frequency: 4.5
+	spawn_ratio: 0.90
 }
 
 country_traffic_info : .country.info.traffic.speedboat.norway {
 	object: trailer.ai_car.speedboat
-	spawn_frequency: 3.0
+	spawn_ratio: 0.30
 }
 
 country_traffic_info : .country.info.traffic.hymer.norway {
 	object: traffic.hymer
-	spawn_frequency: 4.0
+	spawn_ratio: 0.60
 }
 
 country_traffic_info : .country.info.traffic.larus.norway {
 	object: traffic.larus
-	spawn_frequency: 4.0
+	spawn_ratio: 0.60
 }
 
 country_traffic_info : .country.info.traffic.larus_rack.norway {
 	object: traffic.larus.rack
-	spawn_frequency: 4.0
+	spawn_ratio: 0.60
 }
 
 country_traffic_info : .country.info.traffic.larus_roof.norway {
 	object: traffic.larus.roof
-	spawn_frequency: 4.0
+	spawn_ratio: 0.60
+}
+
+# Local vehicle mix
+country_traffic_info : .country.info.traffic.rp.voltse.norway {
+	object: traffic.voltse
+	spawn_ratio: 3.00
+}
+
+country_traffic_info : .country.info.traffic.rp.voltison.s_23.sedan.norway {
+	object: traffic.voltison.s_23.sedan
+	spawn_ratio: 3.00
 }
 }

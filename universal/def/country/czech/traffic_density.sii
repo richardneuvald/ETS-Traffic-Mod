@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Country-wide spawn frequency for CZECH (RoadPulse)
+country_traffic_density : .traffic.density.czech.roadpulse
+{
+	spawn_frequency_modifier: 1
+}
+}

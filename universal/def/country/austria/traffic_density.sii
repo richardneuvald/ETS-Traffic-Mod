@@ -1,0 +1,8 @@
+SiiNunit
+{
+# Country-wide spawn frequency for AUSTRIA (RoadPulse)
+country_traffic_density : .traffic.density.austria.roadpulse
+{
+	spawn_frequency_modifier: 1
+}
+}
